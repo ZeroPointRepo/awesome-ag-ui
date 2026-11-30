@@ -312,6 +312,7 @@
     "Informatics-GU/agentic-interfaces-workshop": "2026-11-09",
     "ipulkitg/travel-agent": "2026-10-26",
     "ipulkitg/trip-planner": "2026-10-26",
+    "isaccanedo/bedrock-agentcore-sdk-python": "2026-11-30",
     "isururajakaruna/agui-agent-test-app": "2026-10-26",
     "it-at-m/mucgpt": "2026-10-12",
     "jamalla/langgraph-copilotkit-a2ui-product-assistant": "2026-09-28",
@@ -441,6 +442,7 @@
     "rajesh-adk-137/StudyPal": "2026-08-27",
     "rajwardhanspimple/XDuet": "2026-11-09",
     "rakesh-vs/a4i": "2026-08-27",
+    "raven-clown/rosetta": "2026-11-30",
     "raven1989/Agno-copilot-ui": "2026-08-27",
     "rbaran17/Ledgerglass": "2026-11-23",
     "rehiy/isrvd": "2026-09-07",
@@ -545,12 +547,14 @@
     "yaalalabs/agent-kernel": "2026-08-27",
     "YashNarK/ai-agri-agent-nextjs": "2026-08-27",
     "ybak/ai-tutorial": "2026-11-09",
+    "ycx2004/globex-agent": "2026-11-30",
     "yuvenhol/agent_foundry": "2026-08-27",
     "yuWorm/agui-antdvn-chat": "2026-08-27",
     "yuWorm/agui-pda-antdv-demo": "2026-08-27",
     "zdsbs/ag-ui-demo": "2026-08-27",
     "ZeroPointRepo/zillow-mcp": "2026-08-27",
     "zonlabs/mcp-ts": "2026-08-27",
-    "zonlabs/registry": "2026-08-27"
+    "zonlabs/registry": "2026-08-27",
+    "zzys-cmd/Cross-Bay": "2026-11-30"
   }
 }

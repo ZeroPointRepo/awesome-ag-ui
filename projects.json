@@ -2,18 +2,18 @@
   "name": "awesome-ag-ui",
   "url": "https://github.com/ZeroPointRepo/awesome-ag-ui",
   "source": "https://github.com/ZeroPointRepo/awesome-ag-ui",
-  "updated": "2026-11-23",
-  "count": 327,
+  "updated": "2026-11-30",
+  "count": 325,
   "coverage": {
     "_note": "What this run actually looked at. `listed` plus every other field equals `candidates`: a candidate the run did not reach is reported here rather than omitted, because a cap that is not published reads as if everything was checked.",
-    "candidates": 841,
-    "listed": 232,
-    "curated": 95,
-    "dropped_no_dependency": 268,
+    "candidates": 854,
+    "listed": 231,
+    "curated": 94,
+    "dropped_no_dependency": 269,
     "dropped_no_install_command": 0,
     "dropped_unreadable": 0,
     "skipped_for_rest_budget": 0,
-    "not_reached_by_cap": 341,
+    "not_reached_by_cap": 354,
     "curated_unchecked_for_rest_budget": 0
   },
   "categories": {
@@ -66,7 +66,7 @@
       "description": {
         "en": "Serve a LangChain agent over AG-UI"
       },
-      "stars": 149985,
+      "stars": 150170,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -84,7 +84,7 @@
       "description": {
         "en": "Drive a CrewAI Flow from the browser"
       },
-      "stars": 61188,
+      "stars": 61376,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -103,7 +103,7 @@
       "description": {
         "en": "Give a LlamaIndex agent a front end"
       },
-      "stars": 52991,
+      "stars": 53080,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -117,7 +117,7 @@
       "description": {
         "en": "Stream a LangGraph run into a React app"
       },
-      "stars": 45294,
+      "stars": 45606,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -135,7 +135,7 @@
       "description": {
         "en": "Put an Agno agent behind a copilot"
       },
-      "stars": 43268,
+      "stars": 43339,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -149,7 +149,7 @@
       "description": {
         "en": "Drop a copilot into a React, Angular, or mobile app"
       },
-      "stars": 38903,
+      "stars": 39058,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -169,7 +169,7 @@
       "description": {
         "en": "Wire a Mastra agent to a chat UI"
       },
-      "stars": 29753,
+      "stars": 29912,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -183,7 +183,7 @@
       "description": {
         "en": "Bridge the Vercel AI SDK"
       },
-      "stars": 28134,
+      "stars": 28288,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -200,7 +200,7 @@
       "description": {
         "en": "Bring a Google ADK agent into a front end"
       },
-      "stars": 22321,
+      "stars": 22447,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -212,20 +212,6 @@
       ]
     },
     {
-      "name": "pydantic-ai",
-      "owner": "pydantic",
-      "url": "https://github.com/pydantic/pydantic-ai",
-      "category": "connect-your-agent-framework-to-a-front-end",
-      "description": {
-        "en": "Serve a Pydantic AI agent over AG-UI"
-      },
-      "stars": 21345,
-      "install": "",
-      "added": "2026-08-27",
-      "agui_dependency": true,
-      "evidence": "the protocol repo ships an integration for it"
-    },
-    {
       "name": "ag-ui",
       "owner": "ag-ui-protocol",
       "url": "https://github.com/ag-ui-protocol/ag-ui",
@@ -233,7 +219,7 @@
       "description": {
         "en": "Read the protocol itself"
       },
-      "stars": 21267,
+      "stars": 22205,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -246,6 +232,20 @@
       ]
     },
     {
+      "name": "pydantic-ai",
+      "owner": "pydantic",
+      "url": "https://github.com/pydantic/pydantic-ai",
+      "category": "connect-your-agent-framework-to-a-front-end",
+      "description": {
+        "en": "Serve a Pydantic AI agent over AG-UI"
+      },
+      "stars": 21460,
+      "install": "",
+      "added": "2026-08-27",
+      "agui_dependency": true,
+      "evidence": "the protocol repo ships an integration for it"
+    },
+    {
       "name": "OpenBot",
       "owner": "CopilotKit",
       "url": "https://github.com/CopilotKit/OpenBot",
@@ -253,7 +253,7 @@
       "description": {
         "en": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool."
       },
-      "stars": 13241,
+      "stars": 14044,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -291,7 +291,7 @@
       "description": {
         "en": "Put a Spring AI agent behind a copilot"
       },
-      "stars": 9672,
+      "stars": 9701,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -308,7 +308,7 @@
       "description": {
         "en": "Run AWS Strands agents with a UI attached"
       },
-      "stars": 9275,
+      "stars": 9320,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -322,7 +322,7 @@
       "description": {
         "en": "Front-end the Claude Agent SDK"
       },
-      "stars": 8627,
+      "stars": 8673,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -336,13 +336,13 @@
       "description": {
         "en": "Your always-on AI coworkers that move between text, calls, and Slack."
       },
-      "stars": 6729,
+      "stars": 6823,
       "install": "",
       "added": "2026-10-05",
       "agui_dependency": true,
       "evidence": "package.json declares an AG-UI package",
       "screenshots": [
-        "https://raw.githubusercontent.com/CopilotKit/OpenDots/HEAD/docs/images/openbot-opendots-skin.png"
+        "https://raw.githubusercontent.com/CopilotKit/OpenDots/HEAD/docs/images/opendots-now-in-openbot.png"
       ]
     },
     {
@@ -353,7 +353,7 @@
       "description": {
         "en": "Connect Firebase Genkit to AG-UI"
       },
-      "stars": 6615,
+      "stars": 6651,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -372,11 +372,14 @@
       "description": {
         "en": "A personal agent with a browser, terminal, files, and work that keeps going built with CopilotKit and AG-UI."
       },
-      "stars": 6575,
+      "stars": 6613,
       "install": "",
       "added": "2026-11-23",
       "agui_dependency": true,
-      "evidence": "package.json declares an AG-UI package"
+      "evidence": "package.json declares an AG-UI package",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CopilotKit/openfuse/HEAD/assets/openfuse-now-in-openbot.png"
+      ]
     },
     {
       "name": "agents",
@@ -386,7 +389,7 @@
       "description": {
         "en": "Run an AG-UI agent on Cloudflare"
       },
-      "stars": 6035,
+      "stars": 6189,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -403,7 +406,7 @@
       "description": {
         "en": "Connect an AG2 conversation to the browser"
       },
-      "stars": 5081,
+      "stars": 5094,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -420,7 +423,7 @@
       "description": {
         "en": "Full toolkit for running an AI agent service built with LangGraph, FastAPI and Streamlit"
       },
-      "stars": 4582,
+      "stars": 4593,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -439,7 +442,7 @@
       "description": {
         "en": "Render generative UI from any agent"
       },
-      "stars": 4270,
+      "stars": 4330,
       "install": "",
       "added": "2026-10-12",
       "agui_dependency": true,
@@ -492,13 +495,13 @@
       "description": {
         "en": "An Open Source template for a proactive AI agent that gets your work done and keeps you in the loop."
       },
-      "stars": 2121,
+      "stars": 2178,
       "install": "",
       "added": "2026-11-09",
       "agui_dependency": true,
       "evidence": "openbot/package.json declares a CopilotKit package",
       "screenshots": [
-        "https://raw.githubusercontent.com/CopilotKit/OpenDuet/HEAD/docs/images/openbot-openduet-skin.png",
+        "https://raw.githubusercontent.com/CopilotKit/OpenDuet/HEAD/docs/images/openduet-now-in-openbot.png",
         "https://raw.githubusercontent.com/CopilotKit/OpenDuet/HEAD/docs/images/openduet-screens.png",
         "https://raw.githubusercontent.com/CopilotKit/OpenDuet/HEAD/docs/images/openbot.png"
       ]
@@ -511,7 +514,7 @@
       "description": {
         "en": "A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability."
       },
-      "stars": 1940,
+      "stars": 1949,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -531,7 +534,7 @@
       "description": {
         "en": "Talk to any MCP server from an agent chat"
       },
-      "stars": 1654,
+      "stars": 1653,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -548,7 +551,7 @@
       "description": {
         "en": "Run a self-hosted on-call agent"
       },
-      "stars": 1307,
+      "stars": 1309,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -560,6 +563,26 @@
       ]
     },
     {
+      "name": "AgenticX",
+      "owner": "DemonDamon",
+      "url": "https://github.com/DemonDamon/AgenticX",
+      "category": "agent-runtimes-and-platforms-that-speak-ag-ui",
+      "description": {
+        "en": "Build on a production multi-agent platform"
+      },
+      "stars": 1280,
+      "install": "",
+      "added": "2026-08-27",
+      "agui_dependency": false,
+      "evidence": "no dependency found",
+      "screenshots": [
+        "https://raw.githubusercontent.com/DemonDamon/AgenticX/HEAD/assets/near-app-icon.png",
+        "https://raw.githubusercontent.com/DemonDamon/AgenticX/HEAD/assets/agenticx-logo-orange-light.svg",
+        "https://raw.githubusercontent.com/DemonDamon/AgenticX/HEAD/assets/AgenticX",
+        "https://raw.githubusercontent.com/DemonDamon/AgenticX/HEAD/desktop/assets/near-desktop-architecture-en.png"
+      ]
+    },
+    {
       "name": "AGenUI",
       "owner": "AGenUI",
       "url": "https://github.com/AGenUI/AGenUI",
@@ -567,7 +590,7 @@
       "description": {
         "en": "Render A2UI natively on iOS, Android, and HarmonyOS"
       },
-      "stars": 1246,
+      "stars": 1258,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": false,
@@ -587,7 +610,7 @@
       "description": {
         "en": "ALwrity - AI-first Digital Marketing Platform. AI Content Strategy and Planning, Multimodal content generation, Publishing, Analytics, AI SEO, Connect & Manage Social Accounts. Marketing OS - WIP"
       },
-      "stars": 1227,
+      "stars": 1232,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -600,26 +623,6 @@
       ]
     },
     {
-      "name": "AgenticX",
-      "owner": "DemonDamon",
-      "url": "https://github.com/DemonDamon/AgenticX",
-      "category": "agent-runtimes-and-platforms-that-speak-ag-ui",
-      "description": {
-        "en": "Build on a production multi-agent platform"
-      },
-      "stars": 1169,
-      "install": "",
-      "added": "2026-08-27",
-      "agui_dependency": false,
-      "evidence": "no dependency found",
-      "screenshots": [
-        "https://raw.githubusercontent.com/DemonDamon/AgenticX/HEAD/assets/near-app-icon.png",
-        "https://raw.githubusercontent.com/DemonDamon/AgenticX/HEAD/assets/agenticx-logo-orange-light.svg",
-        "https://raw.githubusercontent.com/DemonDamon/AgenticX/HEAD/assets/AgenticX",
-        "https://raw.githubusercontent.com/DemonDamon/AgenticX/HEAD/desktop/assets/near-desktop-architecture-en.png"
-      ]
-    },
-    {
       "name": "aimock",
       "owner": "CopilotKit",
       "url": "https://github.com/CopilotKit/aimock",
@@ -627,7 +630,7 @@
       "description": {
         "en": "Mock everything the app talks to"
       },
-      "stars": 1032,
+      "stars": 1036,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -641,7 +644,7 @@
       "description": {
         "en": "Put your agent in Slack, Teams, or Discord"
       },
-      "stars": 958,
+      "stars": 959,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -661,7 +664,7 @@
       "description": {
         "en": "AgentChat 是一个基于 LLM 的智能体交流平台，内置默认 Agent 并支持用户自定义 Agent。通过多轮对话和任务协作，Agent 可以理解并协助完成复杂任务。项目集成 LangChain、Function Call、MCP 协议、RAG、Memory、HITL、Skill、Milvus 和 ElasticSearch 等技术，实现高效的知识检索与工具调用，使用 FastAPI 构建高性能后端服务。"
       },
-      "stars": 936,
+      "stars": 939,
       "install": "",
       "added": "2026-10-19",
       "agui_dependency": true,
@@ -681,7 +684,7 @@
       "description": {
         "en": "Run an AI desktop companion"
       },
-      "stars": 812,
+      "stars": 821,
       "install": "",
       "added": "2026-09-21",
       "agui_dependency": true,
@@ -715,7 +718,7 @@
       "description": {
         "en": "Ship an agent on Bedrock AgentCore"
       },
-      "stars": 786,
+      "stars": 785,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -739,9 +742,7 @@
       "evidence": "package.json declares an AG-UI package",
       "screenshots": [
         "https://raw.githubusercontent.com/datagallery-ai/dataagent/HEAD/docs/assets/readme/gui-demo.gif",
-        "https://raw.githubusercontent.com/datagallery-ai/dataagent/HEAD/docs/assets/readme/runtime-flow.png",
-        "https://raw.githubusercontent.com/datagallery-ai/dataagent/HEAD/docs/assets/readme/tui-demo.gif",
-        "https://raw.githubusercontent.com/datagallery-ai/dataagent/HEAD/docs/assets/readme/database-wall.png"
+        "https://raw.githubusercontent.com/datagallery-ai/dataagent/HEAD/docs/assets/readme/readme-tui.webp"
       ]
     },
     {
@@ -752,7 +753,7 @@
       "description": {
         "en": "Agentic RAG for local and self-hosted document search: hybrid retrieval, reranking and multimodal RAG on embedded LanceDB, with Docling parsing and an MCP server"
       },
-      "stars": 667,
+      "stars": 669,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -766,7 +767,7 @@
       "description": {
         "en": "Manage several agents in one chat"
       },
-      "stars": 565,
+      "stars": 566,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -786,7 +787,7 @@
       "description": {
         "en": "Run an Open Agent Spec agent over AG-UI"
       },
-      "stars": 453,
+      "stars": 455,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -804,7 +805,7 @@
       "description": {
         "en": "Run a research canvas"
       },
-      "stars": 434,
+      "stars": 436,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -821,7 +822,7 @@
       "description": {
         "en": "Stream shadcn components instead of plain text"
       },
-      "stars": 273,
+      "stars": 276,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -835,7 +836,7 @@
       "description": {
         "en": "Ridiculous speed. Readable code."
       },
-      "stars": 248,
+      "stars": 249,
       "install": "",
       "added": "2026-09-14",
       "agui_dependency": true,
@@ -853,7 +854,7 @@
       "description": {
         "en": "🟪 Open-source runtime that ships any LangGraph or Google ADK agent as a production-ready FastAPI service. Bundled , AG-UI copilotkit API, chat UI, 15+ guardrails, MCP, OpenTelemetry, OIDC. One pip install. Self-hosted, no vendor lock-in."
       },
-      "stars": 208,
+      "stars": 209,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -873,7 +874,7 @@
       "description": {
         "en": "Orchestrate a pool of configured agents"
       },
-      "stars": 201,
+      "stars": 203,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -891,7 +892,7 @@
       "description": {
         "en": "Serve a Wayflow agent to a front end"
       },
-      "stars": 191,
+      "stars": 192,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -909,7 +910,7 @@
       "description": {
         "en": "Mastra + UI Frameworks"
       },
-      "stars": 181,
+      "stars": 182,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -941,7 +942,7 @@
       "description": {
         "en": ""
       },
-      "stars": 178,
+      "stars": 179,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -983,7 +984,7 @@
       "description": {
         "en": "Build agentic Angular apps"
       },
-      "stars": 164,
+      "stars": 165,
       "install": "",
       "added": "2026-09-14",
       "agui_dependency": true,
@@ -1045,11 +1046,42 @@
       "description": {
         "en": ""
       },
-      "stars": 106,
+      "stars": 107,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
       "evidence": "agent/pyproject.toml declares an AG-UI package"
+    },
+    {
+      "name": "ntg-agent",
+      "owner": "nashtech-garage",
+      "url": "https://github.com/nashtech-garage/ntg-agent",
+      "category": "unsorted",
+      "description": {
+        "en": "A sample Chatbot in C# using Microsoft Agent Framework"
+      },
+      "stars": 104,
+      "install": "",
+      "added": "2026-09-28",
+      "agui_dependency": true,
+      "evidence": "src/Directory.Packages.props declares an AG-UI package",
+      "screenshots": [
+        "https://raw.githubusercontent.com/nashtech-garage/ntg-agent/HEAD/ntg-agent-components.png"
+      ]
+    },
+    {
+      "name": "awaken",
+      "owner": "awakenworks",
+      "url": "https://github.com/awakenworks/awaken",
+      "category": "unsorted",
+      "description": {
+        "en": "AI agent runtime for Rust — type-safe state, multi-protocol serving, plugin extensibility."
+      },
+      "stars": 102,
+      "install": "",
+      "added": "2026-11-09",
+      "agui_dependency": true,
+      "evidence": "e2e/package.json declares an AG-UI package"
     },
     {
       "name": "AgenticGenUI",
@@ -1066,37 +1098,6 @@
       "evidence": "package.json declares an AG-UI package",
       "screenshots": [
         "https://github.com/user-attachments/assets/ce0190f9-5b12-4c1c-846c-7ce50955ea37"
-      ]
-    },
-    {
-      "name": "awaken",
-      "owner": "awakenworks",
-      "url": "https://github.com/awakenworks/awaken",
-      "category": "unsorted",
-      "description": {
-        "en": "AI agent runtime for Rust — type-safe state, multi-protocol serving, plugin extensibility."
-      },
-      "stars": 101,
-      "install": "",
-      "added": "2026-11-09",
-      "agui_dependency": true,
-      "evidence": "e2e/package.json declares an AG-UI package"
-    },
-    {
-      "name": "ntg-agent",
-      "owner": "nashtech-garage",
-      "url": "https://github.com/nashtech-garage/ntg-agent",
-      "category": "unsorted",
-      "description": {
-        "en": "A sample Chatbot in C# using Microsoft Agent Framework"
-      },
-      "stars": 101,
-      "install": "",
-      "added": "2026-09-28",
-      "agui_dependency": true,
-      "evidence": "src/Directory.Packages.props declares an AG-UI package",
-      "screenshots": [
-        "https://raw.githubusercontent.com/nashtech-garage/ntg-agent/HEAD/ntg-agent-components.png"
       ]
     },
     {
@@ -1172,7 +1173,7 @@
       "description": {
         "en": "Go SDK for standardizing local agent execution across `codex`, `claude`, `cursor` and `codebuddy`."
       },
-      "stars": 80,
+      "stars": 81,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -1210,6 +1211,24 @@
       "evidence": "frontend/package.json declares an AG-UI package"
     },
     {
+      "name": "mucgpt",
+      "owner": "it-at-m",
+      "url": "https://github.com/it-at-m/mucgpt",
+      "category": "unsorted",
+      "description": {
+        "en": "MUCGPT is an assistant-focused AI toolkit aimed at public administration. It includes different modes of interaction and lets users create and share individual assistants."
+      },
+      "stars": 69,
+      "install": "",
+      "added": "2026-10-12",
+      "agui_dependency": true,
+      "evidence": "mucgpt-core-service/pyproject.toml declares an AG-UI package",
+      "screenshots": [
+        "https://raw.githubusercontent.com/it-at-m/mucgpt/HEAD/mucgpt-frontend/src/assets/edelweiss_full_borderd.svg",
+        "https://raw.githubusercontent.com/it-at-m/mucgpt/HEAD/docs/architecture.png"
+      ]
+    },
+    {
       "name": "agent-sdk-go",
       "owner": "agenticenv",
       "url": "https://github.com/agenticenv/agent-sdk-go",
@@ -1242,24 +1261,6 @@
       "screenshots": [
         "https://raw.githubusercontent.com/DaveSimoes/VercelZero/HEAD/assets/vercelzero-readme-demo.gif",
         "https://raw.githubusercontent.com/DaveSimoes/VercelZero/HEAD/assets/banner.svg"
-      ]
-    },
-    {
-      "name": "mucgpt",
-      "owner": "it-at-m",
-      "url": "https://github.com/it-at-m/mucgpt",
-      "category": "unsorted",
-      "description": {
-        "en": "MUCGPT is an assistant-focused AI toolkit aimed at public administration. It includes different modes of interaction and lets users create and share individual assistants."
-      },
-      "stars": 68,
-      "install": "",
-      "added": "2026-10-12",
-      "agui_dependency": true,
-      "evidence": "mucgpt-core-service/pyproject.toml declares an AG-UI package",
-      "screenshots": [
-        "https://raw.githubusercontent.com/it-at-m/mucgpt/HEAD/mucgpt-frontend/src/assets/edelweiss_full_borderd.svg",
-        "https://raw.githubusercontent.com/it-at-m/mucgpt/HEAD/docs/architecture.png"
       ]
     },
     {
@@ -1324,7 +1325,7 @@
       "description": {
         "en": ""
       },
-      "stars": 54,
+      "stars": 55,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -1358,7 +1359,7 @@
       "description": {
         "en": ""
       },
-      "stars": 52,
+      "stars": 53,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -1386,7 +1387,7 @@
       "description": {
         "en": "Enterprise AI Agent Orchestration Platform — Secure, Observable, Configurable. Multi-agent teams with IAM policies, n8n workflows, LangChain memory, LangSmith traces, NemoClaw security, OpenTelemetry, and 20+ LLM providers."
       },
-      "stars": 50,
+      "stars": 51,
       "install": "",
       "added": "2026-08-27",
       "agui_dependency": true,
@@ -1416,6 +1417,26 @@
         "https://raw.githubusercontent.com/CrewForm/crewform/HEAD/.github/assets/crewform-banner.png",
         "https://raw.githubusercontent.com/CrewForm/crewform/HEAD/.github/assets/pipeline-run-hero.gif",
         "https://raw.githubusercontent.com/CrewForm/crewform/HEAD/.github/assets/screenshot-agent-create.png"
+      ]
+    },
+    {
+      "name": "asclaw",
+      "owner": "userlang",
+      "url": "https://github.com/userlang/asclaw",
+      "category": "unsorted",
+      "description": {
+        "en": "🦀 让每个 AI Agent 都能调用世界的工具 —— MCP 服务器与 AI Skills 的一站式平台： 📥 一键导入 · ⚙️ 自动编译 · 🛫 Serverless 托管 · 💬 AG-UI 实时对话 🧠 技能市场 · 🔑 BYOK 模型密钥 · 🏢 企业入驻 · 🛡️ 管理后台"
+      },
+      "stars": 50,
+      "install": "",
+      "added": "2026-11-23",
+      "agui_dependency": true,
+      "evidence": "backend/pyproject.toml declares an AG-UI package",
+      "screenshots": [
+        "https://raw.githubusercontent.com/userlang/asclaw/HEAD/imgs/1首页3016_1607.png",
+        "https://raw.githubusercontent.com/userlang/asclaw/HEAD/imgs/2mcp1284-1304.png",
+        "https://raw.githubusercontent.com/userlang/asclaw/HEAD/imgs/3企业注册.png",
+        "https://raw.githubusercontent.com/userlang/asclaw/HEAD/imgs/4登录中.png"
       ]
     },
     {
@@ -1457,7 +1478,7 @@
       "description": {
         "en": "AI agents that survive production. Self-hosted TypeScript runtime: multi-provider LLMs, tools with approvals, memory & RAG, durable workflows, multi-agent swarms, sandboxed execution, MCP and A2A."
       },
-      "stars": 43,
+      "stars": 44,
       "install": "",
       "added": "2026-11-09",
       "agui_dependency": true,
@@ -1465,26 +1486,6 @@
       "screenshots": [
         "https://repository-images.githubusercontent.com/1124938076/c279914e-15d4-4485-b963-e6e1eba8beb3",
         "https://raw.githubusercontent.com/cogitator-ai/Cogitator-AI/HEAD/logo.png"
-      ]
-    },
-    {
-      "name": "asclaw",
-      "owner": "userlang",
-      "url": "https://github.com/userlang/asclaw",
-      "category": "unsorted",
-      "description": {
-        "en": "🦀 让每个 AI Agent 都能调用世界的工具 —— MCP 服务器与 AI Skills 的一站式平台： 📥 一键导入 · ⚙️ 自动编译 · 🛫 Serverless 托管 · 💬 AG-UI 实时对话 🧠 技能市场 · 🔑 BYOK 模型密钥 · 🏢 企业入驻 · 🛡️ 管理后台"
-      },
-      "stars": 43,
-      "install": "",
-      "added": "2026-11-23",
-      "agui_dependency": true,
-      "evidence": "backend/pyproject.toml declares an AG-UI package",
-      "screenshots": [
-        "https://raw.githubusercontent.com/userlang/asclaw/HEAD/imgs/1首页3016_1607.png",
-        "https://raw.githubusercontent.com/userlang/asclaw/HEAD/imgs/2mcp1284-1304.png",
-        "https://raw.githubusercontent.com/userlang/asclaw/HEAD/imgs/3企业注册.png",
-        "https://raw.githubusercontent.com/userlang/asclaw/HEAD/imgs/4登录中.png"
       ]
     },
     {
@@ -1777,6 +1778,24 @@
       "evidence": "webview/package.json declares a CopilotKit package"
     },
     {
+      "name": "ai-tutorial",
+      "owner": "ybak",
+      "url": "https://github.com/ybak/ai-tutorial",
+      "category": "unsorted",
+      "description": {
+        "en": "中文 AI 应用实战教程（含英文版）：AgentScope Java、MCP、RAGFlow、FastGPT、Langfuse、LiteLLM、CopilotKit，本机实测，在线阅读与源码同仓。Hands-on Chinese AI tutorials (English edition available) covering AgentScope Java, MCP, RAGFlow, FastGPT, Langfuse, LiteLLM, and CopilotKit."
+      },
+      "stars": 29,
+      "install": "",
+      "added": "2026-11-09",
+      "agui_dependency": true,
+      "evidence": "books/copilotkit/demo/starfish-console/package.json declares a CopilotKit package",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ybak/ai-tutorial/HEAD/assets/images/capability-map.zh.png",
+        "https://raw.githubusercontent.com/ybak/ai-tutorial/HEAD/books/agentscope-java/assets/images/chatgroup/rednote-asj.jpg"
+      ]
+    },
+    {
       "name": "sample-agentcore-enterprise-platform",
       "owner": "aws-samples",
       "url": "https://github.com/aws-samples/sample-agentcore-enterprise-platform",
@@ -1810,6 +1829,23 @@
       "evidence": "backend/requirements.txt declares a CopilotKit package",
       "screenshots": [
         "https://github.com/user-attachments/assets/6ed3e665-01d7-49b0-addc-5ae7abdc3ccf"
+      ]
+    },
+    {
+      "name": "PawFlow-Agents",
+      "owner": "allcolor",
+      "url": "https://github.com/allcolor/PawFlow-Agents",
+      "category": "agent-runtimes-and-platforms-that-speak-ag-ui",
+      "description": {
+        "en": "Self-host an agentic workflow platform"
+      },
+      "stars": 27,
+      "install": "",
+      "added": "2026-08-27",
+      "agui_dependency": false,
+      "evidence": "no dependency found",
+      "screenshots": [
+        "https://raw.githubusercontent.com/allcolor/PawFlow-Agents/HEAD/pawflow-logo-512.png"
       ]
     },
     {
@@ -1847,24 +1883,6 @@
       ]
     },
     {
-      "name": "ai-tutorial",
-      "owner": "ybak",
-      "url": "https://github.com/ybak/ai-tutorial",
-      "category": "unsorted",
-      "description": {
-        "en": "中文 AI 应用实战教程（含英文版）：AgentScope Java、MCP、RAGFlow、FastGPT、Langfuse、LiteLLM、CopilotKit，本机实测，在线阅读与源码同仓。Hands-on Chinese AI tutorials (English edition available) covering AgentScope Java, MCP, RAGFlow, FastGPT, Langfuse, LiteLLM, and CopilotKit."
-      },
-      "stars": 27,
-      "install": "",
-      "added": "2026-11-09",
-      "agui_dependency": true,
-      "evidence": "books/copilotkit/demo/starfish-console/package.json declares a CopilotKit package",
-      "screenshots": [
-        "https://raw.githubusercontent.com/ybak/ai-tutorial/HEAD/assets/images/capability-map.zh.png",
-        "https://raw.githubusercontent.com/ybak/ai-tutorial/HEAD/books/agentscope-java/assets/images/chatgroup/rednote-asj.jpg"
-      ]
-    },
-    {
       "name": "kratos-agent",
       "owner": "aiappsgbb",
       "url": "https://github.com/aiappsgbb/kratos-agent",
@@ -1885,21 +1903,18 @@
       ]
     },
     {
-      "name": "PawFlow-Agents",
-      "owner": "allcolor",
-      "url": "https://github.com/allcolor/PawFlow-Agents",
+      "name": "agent-runtimes",
+      "owner": "datalayer",
+      "url": "https://github.com/datalayer/agent-runtimes",
       "category": "agent-runtimes-and-platforms-that-speak-ag-ui",
       "description": {
-        "en": "Self-host an agentic workflow platform"
+        "en": "Run managed agents next to notebooks"
       },
-      "stars": 26,
+      "stars": 25,
       "install": "",
       "added": "2026-08-27",
-      "agui_dependency": false,
-      "evidence": "no dependency found",
-      "screenshots": [
-        "https://raw.githubusercontent.com/allcolor/PawFlow-Agents/HEAD/pawflow-logo-512.png"
-      ]
+      "agui_dependency": true,
+      "evidence": "package.json declares an AG-UI package"
     },
     {
       "name": "agents-everywhere-starter-kit",
@@ -1917,20 +1932,6 @@
       "screenshots": [
         "https://raw.githubusercontent.com/CopilotKit/agents-everywhere-starter-kit/HEAD/assets/banner.png"
       ]
-    },
-    {
-      "name": "agent-runtimes",
-      "owner": "datalayer",
-      "url": "https://github.com/datalayer/agent-runtimes",
-      "category": "agent-runtimes-and-platforms-that-speak-ag-ui",
-      "description": {
-        "en": "Run managed agents next to notebooks"
-      },
-      "stars": 24,
-      "install": "",
-      "added": "2026-08-27",
-      "agui_dependency": true,
-      "evidence": "package.json declares an AG-UI package"
     },
     {
       "name": "langgraph-whatsapp-bot",
@@ -2075,6 +2076,20 @@
       "evidence": "no dependency found"
     },
     {
+      "name": "miiflow-agent",
+      "owner": "MiiFlow",
+      "url": "https://github.com/MiiFlow/miiflow-agent",
+      "category": "unsorted",
+      "description": {
+        "en": "Lightweight Python SDK for LLMs with unified API across 9 providers. Built-in ReAct & Plan-Execute agents, streaming, native tool calling, context injection, structured outputs, and observability."
+      },
+      "stars": 21,
+      "install": "",
+      "added": "2026-10-12",
+      "agui_dependency": true,
+      "evidence": "pyproject.toml declares an AG-UI package"
+    },
+    {
       "name": "opensearch-agent-server",
       "owner": "opensearch-project",
       "url": "https://github.com/opensearch-project/opensearch-agent-server",
@@ -2154,20 +2169,6 @@
       "evidence": "package.json declares an AG-UI package"
     },
     {
-      "name": "miiflow-agent",
-      "owner": "MiiFlow",
-      "url": "https://github.com/MiiFlow/miiflow-agent",
-      "category": "unsorted",
-      "description": {
-        "en": "Lightweight Python SDK for LLMs with unified API across 9 providers. Built-in ReAct & Plan-Execute agents, streaming, native tool calling, context injection, structured outputs, and observability."
-      },
-      "stars": 20,
-      "install": "",
-      "added": "2026-10-12",
-      "agui_dependency": true,
-      "evidence": "pyproject.toml declares an AG-UI package"
-    },
-    {
       "name": "agui_demo",
       "owner": "breeznik",
       "url": "https://github.com/breeznik/agui_demo",
@@ -2180,6 +2181,20 @@
       "added": "2026-08-27",
       "agui_dependency": true,
       "evidence": "frontend-vanilla/package.json declares an AG-UI package"
+    },
+    {
+      "name": "microsoft-agentic-harness",
+      "owner": "MCKRUZ",
+      "url": "https://github.com/MCKRUZ/microsoft-agentic-harness",
+      "category": "unsorted",
+      "description": {
+        "en": "POC template for Microsoft Agent Framework agentic harness — skills, MCP, tools system modeled after Claude Code architecture"
+      },
+      "stars": 19,
+      "install": "",
+      "added": "2026-08-27",
+      "agui_dependency": true,
+      "evidence": "src/Content/Presentation/Presentation.Dashboard/package.json declares an AG-UI package"
     },
     {
       "name": "agents",
@@ -2199,34 +2214,6 @@
       ]
     },
     {
-      "name": "microsoft-agentic-harness",
-      "owner": "MCKRUZ",
-      "url": "https://github.com/MCKRUZ/microsoft-agentic-harness",
-      "category": "unsorted",
-      "description": {
-        "en": "POC template for Microsoft Agent Framework agentic harness — skills, MCP, tools system modeled after Claude Code architecture"
-      },
-      "stars": 18,
-      "install": "",
-      "added": "2026-08-27",
-      "agui_dependency": true,
-      "evidence": "src/Content/Presentation/Presentation.Dashboard/package.json declares an AG-UI package"
-    },
-    {
-      "name": "docquery",
-      "owner": "md-abid-hussain",
-      "url": "https://github.com/md-abid-hussain/docquery",
-      "category": "unsorted",
-      "description": {
-        "en": "DocQuery: Turn your documentation markdown to knowledgebase"
-      },
-      "stars": 18,
-      "install": "",
-      "added": "2026-08-27",
-      "agui_dependency": true,
-      "evidence": "docquery-backend/pyproject.toml declares a CopilotKit package"
-    },
-    {
       "name": "Agents.KT",
       "owner": "Deep-CodeAI",
       "url": "https://github.com/Deep-CodeAI/Agents.KT",
@@ -2244,6 +2231,24 @@
       ]
     },
     {
+      "name": "signoff-ui",
+      "owner": "dgesteves",
+      "url": "https://github.com/dgesteves/signoff-ui",
+      "category": "unsorted",
+      "description": {
+        "en": "Review what your agent changed and approve what it may do: React components for multi-file diff review and tool approvals that return a result your agent acts on, for AI SDK 6 & 7, AG-UI and ACP agents, inside assistant-ui, AI Elements or your own chat."
+      },
+      "stars": 17,
+      "install": "",
+      "added": "2026-10-12",
+      "agui_dependency": true,
+      "evidence": "examples/copilotkit/package.json declares an AG-UI package",
+      "screenshots": [
+        "https://repository-images.githubusercontent.com/1407893234/0def276f-dfdb-4234-8133-0645ffa38fe4",
+        "https://raw.githubusercontent.com/dgesteves/signoff-ui/HEAD/docs/media/demo.webp"
+      ]
+    },
+    {
       "name": "agno-copilotkit-integration",
       "owner": "gauravdhiman",
       "url": "https://github.com/gauravdhiman/agno-copilotkit-integration",
@@ -2256,6 +2261,40 @@
       "added": "2026-08-27",
       "agui_dependency": true,
       "evidence": "backend/requirements.txt declares a CopilotKit package"
+    },
+    {
+      "name": "docquery",
+      "owner": "md-abid-hussain",
+      "url": "https://github.com/md-abid-hussain/docquery",
+      "category": "unsorted",
+      "description": {
+        "en": "DocQuery: Turn your documentation markdown to knowledgebase"
+      },
+      "stars": 17,
+      "install": "",
+      "added": "2026-08-27",
+      "agui_dependency": true,
+      "evidence": "docquery-backend/pyproject.toml declares a CopilotKit package"
+    },
+    {
+      "name": "agent",
+      "owner": "restatedev",
+      "url": "https://github.com/restatedev/agent",
+      "category": "unsorted",
+      "description": {
+        "en": "A durable AI agent on Restate: turns survive crashes and new versions, with human approvals, sandboxed code, sub-agents, schedules and memory. TypeScript reference implementation."
+      },
+      "stars": 17,
+      "install": "",
+      "added": "2026-10-19",
+      "agui_dependency": true,
+      "evidence": "packages/apps/web/package.json declares an AG-UI package",
+      "screenshots": [
+        "https://raw.githubusercontent.com/restatedev/agent/HEAD/docs/images/agent-architecture.png",
+        "https://raw.githubusercontent.com/restatedev/agent/HEAD/docs/images/agent-objects.svg",
+        "https://raw.githubusercontent.com/restatedev/agent/HEAD/docs/images/agent-responsive.svg",
+        "https://raw.githubusercontent.com/restatedev/agent/HEAD/docs/images/durable-turn.svg"
+      ]
     },
     {
       "name": "AG-UI-LangGraph",
@@ -2286,24 +2325,6 @@
       "evidence": "package.json declares a CopilotKit package"
     },
     {
-      "name": "signoff-ui",
-      "owner": "dgesteves",
-      "url": "https://github.com/dgesteves/signoff-ui",
-      "category": "unsorted",
-      "description": {
-        "en": "Review what your agent changed and approve what it may do: React components for multi-file diff review and tool approvals that return a result your agent acts on, for AI SDK 6 & 7, AG-UI and ACP agents, inside assistant-ui, AI Elements or your own chat."
-      },
-      "stars": 16,
-      "install": "",
-      "added": "2026-10-12",
-      "agui_dependency": true,
-      "evidence": "examples/copilotkit/package.json declares an AG-UI package",
-      "screenshots": [
-        "https://repository-images.githubusercontent.com/1407893234/0def276f-dfdb-4234-8133-0645ffa38fe4",
-        "https://raw.githubusercontent.com/dgesteves/signoff-ui/HEAD/docs/media/demo.webp"
-      ]
-    },
-    {
       "name": "glassbox",
       "owner": "jonathanhawkins",
       "url": "https://github.com/jonathanhawkins/glassbox",
@@ -2326,7 +2347,7 @@
       "url": "https://github.com/maelstrom-co/maelstrom",
       "category": "unsorted",
       "description": {
-        "en": "Maelstrom — AI-orchestrated dynamic UI framework"
+        "en": "Maelstrom is a framework for building intent-driven apps. Users say what they want by voice or text, and it coordinates your components."
       },
       "stars": 16,
       "install": "",
@@ -2337,26 +2358,6 @@
         "https://raw.githubusercontent.com/maelstrom-co/maelstrom/HEAD/media/maelstrom-overview.gif",
         "https://raw.githubusercontent.com/maelstrom-co/maelstrom/main/media/logo-black.svg",
         "https://raw.githubusercontent.com/maelstrom-co/maelstrom/HEAD/media/sponsors/coderabbit-light.svg"
-      ]
-    },
-    {
-      "name": "agent",
-      "owner": "restatedev",
-      "url": "https://github.com/restatedev/agent",
-      "category": "unsorted",
-      "description": {
-        "en": "A durable AI agent on Restate: turns survive crashes and new versions, with human approvals, sandboxed code, sub-agents, schedules and memory. TypeScript reference implementation."
-      },
-      "stars": 16,
-      "install": "",
-      "added": "2026-10-19",
-      "agui_dependency": true,
-      "evidence": "packages/apps/web/package.json declares an AG-UI package",
-      "screenshots": [
-        "https://raw.githubusercontent.com/restatedev/agent/HEAD/docs/images/agent-architecture.png",
-        "https://raw.githubusercontent.com/restatedev/agent/HEAD/docs/images/agent-objects.svg",
-        "https://raw.githubusercontent.com/restatedev/agent/HEAD/docs/images/agent-responsive.svg",
-        "https://raw.githubusercontent.com/restatedev/agent/HEAD/docs/images/durable-turn.svg"
       ]
     },
     {
@@ -2737,6 +2738,20 @@
       "evidence": "packages/adapter-agui/package.json declares an AG-UI package"
     },
     {
+      "name": "angular-a2ui-macroquest",
+      "owner": "Soverius-AI",
+      "url": "https://github.com/Soverius-AI/angular-a2ui-macroquest",
+      "category": "unsorted",
+      "description": {
+        "en": "Reference agentic application combining Angular, A2UI, generative UI, and human-in-the-loop workflows."
+      },
+      "stars": 10,
+      "install": "",
+      "added": "2026-10-26",
+      "agui_dependency": true,
+      "evidence": "package.json declares an AG-UI package"
+    },
+    {
       "name": "a2a-travel-demo-app",
       "owner": "TheGreatBonnie",
       "url": "https://github.com/TheGreatBonnie/a2a-travel-demo-app",
@@ -2752,6 +2767,34 @@
       "screenshots": [
         "https://raw.githubusercontent.com/TheGreatBonnie/a2a-travel-demo-app/HEAD/demo.png"
       ]
+    },
+    {
+      "name": "dravr-embacle",
+      "owner": "dravr-ai",
+      "url": "https://github.com/dravr-ai/dravr-embacle",
+      "category": "unsorted",
+      "description": {
+        "en": "Rust library wrapping 12 AI CLI tools as pluggable LLM providers — with OpenAI API client, ACP headless mode, agent loop, MCP server, and OpenAI-compatible REST API"
+      },
+      "stars": 9,
+      "install": "",
+      "added": "2026-08-27",
+      "agui_dependency": true,
+      "evidence": "Cargo.toml declares an AG-UI package"
+    },
+    {
+      "name": "ag-ui-cloudflare",
+      "owner": "Klammertime",
+      "url": "https://github.com/Klammertime/ag-ui-cloudflare",
+      "category": "middleware-change-what-a-run-does-without-touching-the-agent",
+      "description": {
+        "en": "Serve AG-UI from a Cloudflare Worker"
+      },
+      "stars": 9,
+      "install": "",
+      "added": "2026-08-27",
+      "agui_dependency": true,
+      "evidence": "package.json declares an AG-UI package"
     },
     {
       "name": "spring-ai-alibaba-agui",
@@ -2849,20 +2892,6 @@
       "evidence": "package.json declares an AG-UI package"
     },
     {
-      "name": "dravr-embacle",
-      "owner": "dravr-ai",
-      "url": "https://github.com/dravr-ai/dravr-embacle",
-      "category": "unsorted",
-      "description": {
-        "en": "Rust library wrapping 12 AI CLI tools as pluggable LLM providers — with OpenAI API client, ACP headless mode, agent loop, MCP server, and OpenAI-compatible REST API"
-      },
-      "stars": 8,
-      "install": "",
-      "added": "2026-08-27",
-      "agui_dependency": true,
-      "evidence": "Cargo.toml declares an AG-UI package"
-    },
-    {
       "name": "generative-ui-london-hackathon-starter",
       "owner": "jerelvelarde",
       "url": "https://github.com/jerelvelarde/generative-ui-london-hackathon-starter",
@@ -2891,20 +2920,6 @@
       "evidence": "src/requirements.txt declares an AG-UI package"
     },
     {
-      "name": "ag-ui-cloudflare",
-      "owner": "Klammertime",
-      "url": "https://github.com/Klammertime/ag-ui-cloudflare",
-      "category": "middleware-change-what-a-run-does-without-touching-the-agent",
-      "description": {
-        "en": "Serve AG-UI from a Cloudflare Worker"
-      },
-      "stars": 8,
-      "install": "",
-      "added": "2026-08-27",
-      "agui_dependency": true,
-      "evidence": "package.json declares an AG-UI package"
-    },
-    {
       "name": "podcast_agent",
       "owner": "XingtongCai",
       "url": "https://github.com/XingtongCai/podcast_agent",
@@ -2919,21 +2934,23 @@
       "evidence": "backend/requirements.txt declares an AG-UI package"
     },
     {
-      "name": "generative-a11y",
-      "owner": "bhaveshchow20",
-      "url": "https://github.com/bhaveshchow20/generative-a11y",
-      "category": "render-the-agent-in-your-front-end",
+      "name": "omxcode",
+      "owner": "abhisheksreesaila",
+      "url": "https://github.com/abhisheksreesaila/omxcode",
+      "category": "unsorted",
       "description": {
-        "en": "Keep a streaming agent interface accessible"
+        "en": "Write an app once in Mojo; get native Linux, web, Mac and iPhone apps, with the GPU in the same language"
       },
       "stars": 7,
       "install": "",
-      "added": "2026-08-27",
+      "added": "2026-11-09",
       "agui_dependency": true,
-      "evidence": "package.json declares an AG-UI package",
+      "evidence": "bench/copilotkit/package.json declares an AG-UI package",
       "screenshots": [
-        "https://repository-images.githubusercontent.com/1329294056/057eb5e7-c8ef-40ad-9b23-3e9eccfb4357",
-        "https://raw.githubusercontent.com/bhaveshchow20/generative-a11y/HEAD/.github/assets/header.svg"
+        "https://raw.githubusercontent.com/abhisheksreesaila/omxcode/HEAD/docs/img/logo.svg",
+        "https://raw.githubusercontent.com/abhisheksreesaila/omxcode/HEAD/docs/img/readme-report.jpg",
+        "https://raw.githubusercontent.com/abhisheksreesaila/omxcode/HEAD/docs/img/lens-linux.jpg",
+        "https://raw.githubusercontent.com/abhisheksreesaila/omxcode/HEAD/docs/img/analytics-linux.png"
       ]
     },
     {
@@ -2975,7 +2992,7 @@
       "url": "https://github.com/silver-kite-wu/ArtVerse",
       "category": "unsorted",
       "description": {
-        "en": "AI 漫画创作工作台，支持故事管理、分镜生成、漫画出图和章节级智能体协作。"
+        "en": "AI 小说/漫画创作工作台，支持故事管理、分镜生成、漫画出图和章节级智能体协作，旨在帮助创作者进行小说创作及配套的漫画生成，欢迎共创or提意见。"
       },
       "stars": 7,
       "install": "",
@@ -3019,26 +3036,6 @@
       "added": "2026-08-27",
       "agui_dependency": true,
       "evidence": "requirements.txt declares an AG-UI package"
-    },
-    {
-      "name": "omxcode",
-      "owner": "abhisheksreesaila",
-      "url": "https://github.com/abhisheksreesaila/omxcode",
-      "category": "unsorted",
-      "description": {
-        "en": "Write an app once in Mojo; get native Linux, web, Mac and iPhone apps, with the GPU in the same language"
-      },
-      "stars": 6,
-      "install": "",
-      "added": "2026-11-09",
-      "agui_dependency": true,
-      "evidence": "bench/copilotkit/package.json declares an AG-UI package",
-      "screenshots": [
-        "https://raw.githubusercontent.com/abhisheksreesaila/omxcode/HEAD/docs/img/logo.svg",
-        "https://raw.githubusercontent.com/abhisheksreesaila/omxcode/HEAD/docs/img/readme-report.jpg",
-        "https://raw.githubusercontent.com/abhisheksreesaila/omxcode/HEAD/docs/img/lens-linux.jpg",
-        "https://raw.githubusercontent.com/abhisheksreesaila/omxcode/HEAD/docs/img/analytics-linux.png"
-      ]
     },
     {
       "name": "ably-ai-transport-js",
@@ -3095,6 +3092,25 @@
       ]
     },
     {
+      "name": "agui-inspector",
+      "owner": "dogganidhal",
+      "url": "https://github.com/dogganidhal/agui-inspector",
+      "category": "unsorted",
+      "description": {
+        "en": "See the wire of any AG-UI server. Records every request and SSE frame, validates them against the protocol, and drives runs like a client: interrupts, client tools and A2UI surfaces."
+      },
+      "stars": 6,
+      "install": "",
+      "added": "2026-10-05",
+      "agui_dependency": true,
+      "evidence": "packages/inspector/package.json declares an AG-UI package",
+      "screenshots": [
+        "https://repository-images.githubusercontent.com/1400636918/c9fc1b0d-8770-40c3-870c-fc1cdaf2808d",
+        "https://raw.githubusercontent.com/dogganidhal/agui-inspector/HEAD/branding/icon.svg",
+        "https://raw.githubusercontent.com/dogganidhal/agui-inspector/HEAD/docs/images/showcase-light.webp"
+      ]
+    },
+    {
       "name": "copilotkit-debugger",
       "owner": "mnutt",
       "url": "https://github.com/mnutt/copilotkit-debugger",
@@ -3128,20 +3144,6 @@
         "https://raw.githubusercontent.com/RobbieXie/Bifrost-AI/HEAD/docs/images/image-01-weatherAgent.png",
         "https://raw.githubusercontent.com/RobbieXie/Bifrost-AI/HEAD/docs/images/image-02-refundOrder.png"
       ]
-    },
-    {
-      "name": "pi-app",
-      "owner": "shengxiao20",
-      "url": "https://github.com/shengxiao20/pi-app",
-      "category": "unsorted",
-      "description": {
-        "en": "An web interface for pi, based on AG-UI."
-      },
-      "stars": 6,
-      "install": "",
-      "added": "2026-11-23",
-      "agui_dependency": true,
-      "evidence": "package.json declares an AG-UI package"
     },
     {
       "name": "10xgraph-api",
@@ -3412,6 +3414,34 @@
       "evidence": "requirements.txt declares an AG-UI package"
     },
     {
+      "name": "pi-app",
+      "owner": "shengxiao20",
+      "url": "https://github.com/shengxiao20/pi-app",
+      "category": "unsorted",
+      "description": {
+        "en": "An web interface for pi, based on AG-UI."
+      },
+      "stars": 5,
+      "install": "",
+      "added": "2026-11-23",
+      "agui_dependency": true,
+      "evidence": "package.json declares an AG-UI package"
+    },
+    {
+      "name": "fastapi_langgraph_template",
+      "owner": "TekkenSteve",
+      "url": "https://github.com/TekkenSteve/fastapi_langgraph_template",
+      "category": "unsorted",
+      "description": {
+        "en": "Production-ready template for a self-hosted Agent Protocol server: FastAPI + LangGraph + PostgreSQL (+ optional Redis), clean-architecture layering, dual graph-authoring paradigms, staged writes, generative UI, and a CopilotKit demo frontend. E2E-tested with real SDK clients."
+      },
+      "stars": 5,
+      "install": "",
+      "added": "2026-09-14",
+      "agui_dependency": true,
+      "evidence": "apps/web/package.json declares an AG-UI package"
+    },
+    {
       "name": "copilotkit-langgraph-demo",
       "owner": "tikal",
       "url": "https://github.com/tikal/copilotkit-langgraph-demo",
@@ -3440,6 +3470,24 @@
       "evidence": "frontend/package.json declares an AG-UI package",
       "screenshots": [
         "https://raw.githubusercontent.com/xxyckiki/MAF-AGUI-Azure-Template/HEAD/docs/images/architect.png"
+      ]
+    },
+    {
+      "name": "zillow-mcp",
+      "owner": "ZeroPointRepo",
+      "url": "https://github.com/ZeroPointRepo/zillow-mcp",
+      "category": "give-an-ag-ui-agent-tools",
+      "description": {
+        "en": "Look up a US property, its Zestimate, and its price history"
+      },
+      "stars": 5,
+      "install": "",
+      "added": "2026-08-27",
+      "agui_dependency": true,
+      "evidence": "live MCP endpoint, takes a bearer key the middleware can stamp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ZeroPointRepo/zillow-mcp/HEAD/assets/zillapi-mcp.jpg",
+        "https://raw.githubusercontent.com/ZeroPointRepo/zillow-mcp/HEAD/assets/zillapi-cta.jpg"
       ]
     },
     {
@@ -3520,25 +3568,6 @@
       "evidence": "package.json declares an AG-UI package"
     },
     {
-      "name": "agui-inspector",
-      "owner": "dogganidhal",
-      "url": "https://github.com/dogganidhal/agui-inspector",
-      "category": "unsorted",
-      "description": {
-        "en": "See the wire of any AG-UI server. Records every request and SSE frame, validates them against the protocol, and drives runs like a client: interrupts, client tools and A2UI surfaces."
-      },
-      "stars": 4,
-      "install": "",
-      "added": "2026-10-05",
-      "agui_dependency": true,
-      "evidence": "packages/inspector/package.json declares an AG-UI package",
-      "screenshots": [
-        "https://repository-images.githubusercontent.com/1400636918/c9fc1b0d-8770-40c3-870c-fc1cdaf2808d",
-        "https://raw.githubusercontent.com/dogganidhal/agui-inspector/HEAD/branding/icon.svg",
-        "https://raw.githubusercontent.com/dogganidhal/agui-inspector/HEAD/docs/images/showcase-light.webp"
-      ]
-    },
-    {
       "name": "ice-agent-console",
       "owner": "ice-render",
       "url": "https://github.com/ice-render/ice-agent-console",
@@ -3588,20 +3617,6 @@
       "added": "2026-09-07",
       "agui_dependency": true,
       "evidence": "session-1-result/package.json declares an AG-UI package"
-    },
-    {
-      "name": "fastapi_langgraph_template",
-      "owner": "TekkenSteve",
-      "url": "https://github.com/TekkenSteve/fastapi_langgraph_template",
-      "category": "unsorted",
-      "description": {
-        "en": "Production-ready template for a self-hosted Agent Protocol server: FastAPI + LangGraph + PostgreSQL (+ optional Redis), clean-architecture layering, dual graph-authoring paradigms, staged writes, generative UI, and a CopilotKit demo frontend. E2E-tested with real SDK clients."
-      },
-      "stars": 4,
-      "install": "",
-      "added": "2026-09-14",
-      "agui_dependency": true,
-      "evidence": "apps/web/package.json declares an AG-UI package"
     },
     {
       "name": "AG-UI-AG2",
@@ -3658,24 +3673,6 @@
       "added": "2026-08-27",
       "agui_dependency": true,
       "evidence": "pyproject.toml declares an AG-UI package"
-    },
-    {
-      "name": "zillow-mcp",
-      "owner": "ZeroPointRepo",
-      "url": "https://github.com/ZeroPointRepo/zillow-mcp",
-      "category": "give-an-ag-ui-agent-tools",
-      "description": {
-        "en": "Look up a US property, its Zestimate, and its price history"
-      },
-      "stars": 4,
-      "install": "",
-      "added": "2026-08-27",
-      "agui_dependency": true,
-      "evidence": "live MCP endpoint, takes a bearer key the middleware can stamp",
-      "screenshots": [
-        "https://raw.githubusercontent.com/ZeroPointRepo/zillow-mcp/HEAD/assets/zillapi-mcp.jpg",
-        "https://raw.githubusercontent.com/ZeroPointRepo/zillow-mcp/HEAD/assets/zillapi-cta.jpg"
-      ]
     },
     {
       "name": "masterclass-maf",
@@ -3786,6 +3783,20 @@
       "added": "2026-08-27",
       "agui_dependency": true,
       "evidence": "agui-test-server/package.json declares an AG-UI package"
+    },
+    {
+      "name": "axiom-masterclass-gotech-world-2026",
+      "owner": "gsans",
+      "url": "https://github.com/gsans/axiom-masterclass-gotech-world-2026",
+      "category": "unsorted",
+      "description": {
+        "en": "Lab materials for the Axiom Masterclass at GoTech World 2026 (Bucharest): hands-on agentic engineering with ADK and MCP. Includes labs, reference notebooks, solutions, setup guides and the Mission Control demo."
+      },
+      "stars": 3,
+      "install": "",
+      "added": "2026-11-23",
+      "agui_dependency": true,
+      "evidence": "mission-control/backend/pyproject.toml declares an AG-UI package"
     },
     {
       "name": "agentickit",
@@ -3913,6 +3924,20 @@
       "evidence": "pyproject.toml declares an AG-UI package"
     },
     {
+      "name": "ag-ui-rust",
+      "owner": "KimSoungRyoul",
+      "url": "https://github.com/KimSoungRyoul/ag-ui-rust",
+      "category": "unsorted",
+      "description": {
+        "en": "Rust SDK for the AG-UI and A2UI protocols: typed events, typestate server emitters, executor-agnostic client, axum binding"
+      },
+      "stars": 3,
+      "install": "",
+      "added": "2026-09-07",
+      "agui_dependency": true,
+      "evidence": "crates/ag-ui/Cargo.toml declares an AG-UI package"
+    },
+    {
       "name": "langchain-copilotkit",
       "owner": "mahm",
       "url": "https://github.com/mahm/langchain-copilotkit",
@@ -3993,6 +4018,24 @@
       ]
     },
     {
+      "name": "rosetta",
+      "owner": "raven-clown",
+      "url": "https://github.com/raven-clown/rosetta",
+      "category": "unsorted",
+      "description": {
+        "en": "Write an agent once, serve it over MCP, A2A, ACP and AG-UI at the same time."
+      },
+      "stars": 3,
+      "install": "",
+      "added": "2026-11-30",
+      "agui_dependency": true,
+      "evidence": "go.mod declares an AG-UI package",
+      "screenshots": [
+        "https://raw.githubusercontent.com/raven-clown/rosetta/HEAD/docs/assets/header-light.svg",
+        "https://raw.githubusercontent.com/raven-clown/rosetta/HEAD/docs/assets/how-it-works-light.svg"
+      ]
+    },
+    {
       "name": "Dominad",
       "owner": "samy-clivolt",
       "url": "https://github.com/samy-clivolt/Dominad",
@@ -4022,6 +4065,20 @@
       "added": "2026-08-27",
       "agui_dependency": true,
       "evidence": "pyproject.toml declares an AG-UI package"
+    },
+    {
+      "name": "adk-a2ui-copilotkit",
+      "owner": "tosun-si",
+      "url": "https://github.com/tosun-si/adk-a2ui-copilotkit",
+      "category": "unsorted",
+      "description": {
+        "en": "Native A2UI (agent-driven generative UI) with Google ADK + CopilotKit. Same use case as the previous article — a FIFA World Cup stats agent that queries BigQuery through MCP (via Agent Registry) — but here the agent **drives the UI itself through Google's A2UI protocol, instead of tunneling a chart JSON blob through a BFF."
+      },
+      "stars": 3,
+      "install": "",
+      "added": "2026-09-28",
+      "agui_dependency": true,
+      "evidence": "agent/pyproject.toml declares an AG-UI package"
     },
     {
       "name": "nexus",
@@ -4055,6 +4112,24 @@
       "evidence": "backend/requirements.txt declares an AG-UI package",
       "screenshots": [
         "https://raw.githubusercontent.com/trumhemcut/agentkit/HEAD/chat_screen.png"
+      ]
+    },
+    {
+      "name": "my-agent",
+      "owner": "WinterChenS",
+      "url": "https://github.com/WinterChenS/my-agent",
+      "category": "unsorted",
+      "description": {
+        "en": "可私有部署的 AI Agent 平台：Spring Boot 3 + AgentScope(Java) + React。支持 AG-UI 流式对话、Skill / MCP / 连接器、IM 渠道、定时任务，以及驱动本机已登录浏览器标签页的扩展。"
+      },
+      "stars": 3,
+      "install": "",
+      "added": "2026-11-23",
+      "agui_dependency": true,
+      "evidence": "frontend/package.json declares an AG-UI package",
+      "screenshots": [
+        "https://raw.githubusercontent.com/WinterChenS/my-agent/HEAD/docs/assets/chat-overview.png",
+        "https://raw.githubusercontent.com/WinterChenS/my-agent/HEAD/docs/assets/artifact-preview.png"
       ]
     },
     {
@@ -4323,20 +4398,6 @@
       ]
     },
     {
-      "name": "Tracon",
-      "owner": "farukatasoy",
-      "url": "https://github.com/farukatasoy/Tracon",
-      "category": "unsorted",
-      "description": {
-        "en": "Production control plane for Microsoft Agent Framework: recorded runs, tenant isolation, governance, and an embedded console."
-      },
-      "stars": 2,
-      "install": "",
-      "added": "2026-11-09",
-      "agui_dependency": true,
-      "evidence": "Directory.Packages.props declares an AG-UI package"
-    },
-    {
       "name": "agno-agui-test",
       "owner": "georgeneokq",
       "url": "https://github.com/georgeneokq/agno-agui-test",
@@ -4363,20 +4424,6 @@
       "added": "2026-08-27",
       "agui_dependency": true,
       "evidence": "backend/requirements.txt declares an AG-UI package"
-    },
-    {
-      "name": "axiom-masterclass-gotech-world-2026",
-      "owner": "gsans",
-      "url": "https://github.com/gsans/axiom-masterclass-gotech-world-2026",
-      "category": "unsorted",
-      "description": {
-        "en": "Lab materials for the Axiom Masterclass at GoTech World 2026 (Bucharest): hands-on agentic engineering with ADK and MCP. Includes labs, reference notebooks, solutions, setup guides and the Mission Control demo."
-      },
-      "stars": 2,
-      "install": "",
-      "added": "2026-11-23",
-      "agui_dependency": true,
-      "evidence": "mission-control/backend/pyproject.toml declares an AG-UI package"
     },
     {
       "name": "gugu-agent",
@@ -4462,18 +4509,21 @@
       ]
     },
     {
-      "name": "agentic-interfaces-workshop",
-      "owner": "Informatics-GU",
-      "url": "https://github.com/Informatics-GU/agentic-interfaces-workshop",
+      "name": "bedrock-agentcore-sdk-python",
+      "owner": "isaccanedo",
+      "url": "https://github.com/isaccanedo/bedrock-agentcore-sdk-python",
       "category": "unsorted",
       "description": {
-        "en": "Workshop materials on agentic interfaces for AI-driven user experiences"
+        "en": "Python SDK for transforming any AI agent into a production-ready application. Framework-agnostic primitives for runtime, memory, authentication, and tools with AWS-managed infrastructure"
       },
       "stars": 2,
       "install": "",
-      "added": "2026-11-09",
+      "added": "2026-11-30",
       "agui_dependency": true,
-      "evidence": "backend/requirements.txt declares an AG-UI package"
+      "evidence": "pyproject.toml declares an AG-UI package",
+      "screenshots": [
+        "https://github.com/user-attachments/assets/b8b9456d-c9e2-45e1-ac5b-760f21f1ac18"
+      ]
     },
     {
       "name": "ag-ui-dify-adapter",
@@ -4538,20 +4588,6 @@
       "added": "2026-08-27",
       "agui_dependency": true,
       "evidence": "crates/ag-ui-protocol/Cargo.toml declares an AG-UI package"
-    },
-    {
-      "name": "ag-ui-rust",
-      "owner": "KimSoungRyoul",
-      "url": "https://github.com/KimSoungRyoul/ag-ui-rust",
-      "category": "unsorted",
-      "description": {
-        "en": "Rust SDK for the AG-UI and A2UI protocols: typed events, typestate server emitters, executor-agnostic client, axum binding"
-      },
-      "stars": 2,
-      "install": "",
-      "added": "2026-09-07",
-      "agui_dependency": true,
-      "evidence": "crates/ag-ui/Cargo.toml declares an AG-UI package"
     },
     {
       "name": "ag-ui-validate",
@@ -4625,23 +4661,6 @@
       "added": "2026-09-28",
       "agui_dependency": true,
       "evidence": "package.json declares an AG-UI package"
-    },
-    {
-      "name": "agentic-devops-starter",
-      "owner": "MSFT-AI-BUILD-INTERNAL",
-      "url": "https://github.com/MSFT-AI-BUILD-INTERNAL/agentic-devops-starter",
-      "category": "unsorted",
-      "description": {
-        "en": "MVP for Agentic DevOps Starter (Compass)"
-      },
-      "stars": 2,
-      "install": "",
-      "added": "2026-08-27",
-      "agui_dependency": true,
-      "evidence": "app/frontend/package.json declares a CopilotKit package",
-      "screenshots": [
-        "https://raw.githubusercontent.com/MSFT-AI-BUILD-INTERNAL/agentic-devops-starter/HEAD/docs/diagram_v2.png"
-      ]
     },
     {
       "name": "mastra-starter",
@@ -4816,6 +4835,20 @@
       "evidence": "go.mod declares an AG-UI package"
     },
     {
+      "name": "ag-ui-packt-intro",
+      "owner": "Soverius-AI",
+      "url": "https://github.com/Soverius-AI/ag-ui-packt-intro",
+      "category": "unsorted",
+      "description": {
+        "en": ""
+      },
+      "stars": 2,
+      "install": "",
+      "added": "2026-10-26",
+      "agui_dependency": true,
+      "evidence": "package.json declares an AG-UI package"
+    },
+    {
       "name": "HelpdeskAI.CSharp",
       "owner": "sreyanchoudhury",
       "url": "https://github.com/sreyanchoudhury/HelpdeskAI.CSharp",
@@ -4902,18 +4935,18 @@
       ]
     },
     {
-      "name": "adk-a2ui-copilotkit",
-      "owner": "tosun-si",
-      "url": "https://github.com/tosun-si/adk-a2ui-copilotkit",
+      "name": "ai-mail-copilot",
+      "owner": "trickymind1324",
+      "url": "https://github.com/trickymind1324/ai-mail-copilot",
       "category": "unsorted",
       "description": {
-        "en": "Native A2UI (agent-driven generative UI) with Google ADK + CopilotKit. Same use case as the previous article — a FIFA World Cup stats agent that queries BigQuery through MCP (via Agent Registry) — but here the agent **drives the UI itself through Google's A2UI protocol, instead of tunneling a chart JSON blob through a BFF."
+        "en": "An AI mail client where the assistant drives the UI — compose, search, open and reply by natural language, against real Gmail with a self-hosted Ollama model."
       },
       "stars": 2,
       "install": "",
-      "added": "2026-09-28",
+      "added": "2026-08-31",
       "agui_dependency": true,
-      "evidence": "agent/pyproject.toml declares an AG-UI package"
+      "evidence": "package.json declares a CopilotKit package"
     },
     {
       "name": "AIaaS-Boilerplate-Framework",
@@ -4949,24 +4982,6 @@
       ]
     },
     {
-      "name": "my-agent",
-      "owner": "WinterChenS",
-      "url": "https://github.com/WinterChenS/my-agent",
-      "category": "unsorted",
-      "description": {
-        "en": "可私有部署的 AI Agent 平台：Spring Boot 3 + AgentScope(Java) + React。支持 AG-UI 流式对话、Skill / MCP / 连接器、IM 渠道、定时任务，以及驱动本机已登录浏览器标签页的扩展。"
-      },
-      "stars": 2,
-      "install": "",
-      "added": "2026-11-23",
-      "agui_dependency": true,
-      "evidence": "frontend/package.json declares an AG-UI package",
-      "screenshots": [
-        "https://raw.githubusercontent.com/WinterChenS/my-agent/HEAD/docs/assets/chat-overview.png",
-        "https://raw.githubusercontent.com/WinterChenS/my-agent/HEAD/docs/assets/artifact-preview.png"
-      ]
-    },
-    {
       "name": "life-book-by-jack-and-lok",
       "owner": "wonglok",
       "url": "https://github.com/wonglok/life-book-by-jack-and-lok",
@@ -4995,6 +5010,24 @@
       "evidence": "pyproject.toml declares an AG-UI package"
     },
     {
+      "name": "globex-agent",
+      "owner": "ycx2004",
+      "url": "https://github.com/ycx2004/globex-agent",
+      "category": "unsorted",
+      "description": {
+        "en": "跨境电商选购 Agent —— 本地 demo（RAG 链路走通，不接实时 API）"
+      },
+      "stars": 2,
+      "install": "",
+      "added": "2026-11-30",
+      "agui_dependency": true,
+      "evidence": "pyproject.toml declares an AG-UI package",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ycx2004/globex-agent/HEAD/assets/readme/globex-app-overview.png",
+        "https://github.com/user-attachments/assets/7851f1f8-7ea2-47fa-a614-eac015112060"
+      ]
+    },
+    {
       "name": "ag-ui-demo",
       "owner": "zdsbs",
       "url": "https://github.com/zdsbs/ag-ui-demo",
@@ -5007,6 +5040,26 @@
       "added": "2026-08-27",
       "agui_dependency": true,
       "evidence": "requirements.txt declares an AG-UI package"
+    },
+    {
+      "name": "Cross-Bay",
+      "owner": "zzys-cmd",
+      "url": "https://github.com/zzys-cmd/Cross-Bay",
+      "category": "unsorted",
+      "description": {
+        "en": "跨境电商选购 Agent：AgentScope 2.x + FastAPI + AG-UI"
+      },
+      "stars": 2,
+      "install": "",
+      "added": "2026-11-30",
+      "agui_dependency": true,
+      "evidence": "pyproject.toml declares an AG-UI package",
+      "screenshots": [
+        "https://raw.githubusercontent.com/zzys-cmd/Cross-Bay/HEAD/assets/readme/demo.gif",
+        "https://raw.githubusercontent.com/zzys-cmd/Cross-Bay/HEAD/assets/readme/crossbay-app-desktop-home.png",
+        "https://raw.githubusercontent.com/zzys-cmd/Cross-Bay/HEAD/assets/readme/crossbay-app-desktop-chat.png",
+        "https://raw.githubusercontent.com/zzys-cmd/Cross-Bay/HEAD/assets/readme/crossbay-app-mobile-overview.png"
+      ]
     },
     {
       "name": "Aguickore",
@@ -5165,10 +5218,7 @@
       "install": "",
       "added": "2026-11-23",
       "agui_dependency": true,
-      "evidence": "package.json declares an AG-UI package",
-      "screenshots": [
-        "https://raw.githubusercontent.com/Artui/agents-web-components/HEAD/logo.svg"
-      ]
+      "evidence": "package.json declares an AG-UI package"
     },
     {
       "name": "a2a-demo-travel-app",
@@ -5214,80 +5264,6 @@
       "added": "2026-10-26",
       "agui_dependency": true,
       "evidence": "agent/requirements.txt declares an AG-UI package"
-    },
-    {
-      "name": "Alix-AI",
-      "owner": "bUxEE",
-      "url": "https://github.com/bUxEE/Alix-AI",
-      "category": "unsorted",
-      "description": {
-        "en": ""
-      },
-      "stars": 1,
-      "install": "",
-      "added": "2026-10-26",
-      "agui_dependency": true,
-      "evidence": "sdk/copilotkit-adapter/package.json declares an AG-UI package",
-      "screenshots": [
-        "https://raw.githubusercontent.com/bUxEE/Alix-AI/HEAD/docs/assets/brand/alix-icon.svg",
-        "https://raw.githubusercontent.com/bUxEE/Alix-AI/HEAD/docs/assets/brand/alix-text.svg"
-      ]
-    },
-    {
-      "name": "shoppilot",
-      "owner": "chunmuart",
-      "url": "https://github.com/chunmuart/shoppilot",
-      "category": "unsorted",
-      "description": {
-        "en": ""
-      },
-      "stars": 1,
-      "install": "",
-      "added": "2026-11-09",
-      "agui_dependency": true,
-      "evidence": "pyproject.toml declares an AG-UI package"
-    },
-    {
-      "name": "facebook-messenger-agui-client",
-      "owner": "contextablemark",
-      "url": "https://github.com/contextablemark/facebook-messenger-agui-client",
-      "category": "unsorted",
-      "description": {
-        "en": "Thin client for communicating with AG-UI compatible agents via Facebook Messenger"
-      },
-      "stars": 1,
-      "install": "",
-      "added": "2026-08-27",
-      "agui_dependency": true,
-      "evidence": "packages/core/package.json declares an AG-UI package"
-    },
-    {
-      "name": "commerce-agent-frontend-implementation",
-      "owner": "coveo-labs",
-      "url": "https://github.com/coveo-labs/commerce-agent-frontend-implementation",
-      "category": "unsorted",
-      "description": {
-        "en": "Angular reference app and implementation guide for a conversational commerce storefront using AG-UI and A2UI."
-      },
-      "stars": 1,
-      "install": "",
-      "added": "2026-10-26",
-      "agui_dependency": true,
-      "evidence": "package.json declares an AG-UI package"
-    },
-    {
-      "name": "commerce-agent-frontend-implementation-react",
-      "owner": "coveo-labs",
-      "url": "https://github.com/coveo-labs/commerce-agent-frontend-implementation-react",
-      "category": "unsorted",
-      "description": {
-        "en": ""
-      },
-      "stars": 1,
-      "install": "",
-      "added": "2026-09-14",
-      "agui_dependency": true,
-      "evidence": "package.json declares an AG-UI package"
     },
     {
       "name": "ravnar",
