@@ -370,6 +370,7 @@ The plugins those sessions run are catalogued in
 
 - **Turn a sentence into a rendered UI over MCP** with [GenUI_MCP](https://github.com/adner/GenUI_MCP) by [adner](https://github.com/adner). MCP Apps server that generates interface descriptions an AG-UI front end renders. 10★, MIT.
 - **Wire MCP servers into a copilot** with [mcp-client](https://github.com/CopilotKit/mcp-client) by [CopilotKit](https://github.com/CopilotKit). Smaller companion client for the same job. 12★.
+- **Give the agent memory that lasts across sessions** with [mind-copilotkit](https://github.com/theastraway/mind-copilotkit) by [theastraway](https://github.com/theastraway). Server-side remember, recall, and query tools for a CopilotKit BuiltInAgent (v2) or runtime actions (v1), backed by the MIND memory API. 0★, MIT.
 - **Talk to any MCP server from an agent chat** with [open-mcp-client](https://github.com/CopilotKit/open-mcp-client) by [CopilotKit](https://github.com/CopilotKit). Reference client showing an MCP-backed agent end to end. 1,647★.
 - **Search your docs and code from the chat** with [pathfinder](https://github.com/CopilotKit/pathfinder) by [CopilotKit](https://github.com/CopilotKit). Self-hosted MCP server for documentation and code search. 34★.
 - **Look up a US property, its Zestimate, and its price history** with [zillow-mcp](https://github.com/ZeroPointRepo/zillow-mcp) by [ZeroPointRepo](https://github.com/ZeroPointRepo). Hosted MCP server for Zillow data. Takes a plain bearer key, so it drops straight into the MCP middleware config above. 1★, MIT.
