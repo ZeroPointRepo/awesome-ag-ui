@@ -5,65 +5,65 @@ is [README.md](README.md).
 
 | Name | What it does | ★ | AG-UI dependency |
 |---|---|---|---|
-| [langchain](https://github.com/langchain-ai/langchain) | Serve a LangChain agent over AG-UI | 150.8k | ✅ the protocol repo ships an integration for it |
-| [crewAI](https://github.com/crewAIInc/crewAI) | Drive a CrewAI Flow from the browser | 61.9k | ✅ the protocol repo ships an integration for it |
+| [langchain](https://github.com/langchain-ai/langchain) | Serve a LangChain agent over AG-UI | 151k | ✅ the protocol repo ships an integration for it |
+| [crewAI](https://github.com/crewAIInc/crewAI) | Drive a CrewAI Flow from the browser | 62.1k | ✅ the protocol repo ships an integration for it |
 | [llama_index](https://github.com/run-llama/llama_index) | Give a LlamaIndex agent a front end | 53.3k | ✅ the protocol repo ships an integration for it |
-| [langgraph](https://github.com/langchain-ai/langgraph) | Stream a LangGraph run into a React app | 46.3k | ✅ the protocol repo ships an integration for it |
-| [agno](https://github.com/agno-agi/agno) | Put an Agno agent behind a copilot | 43.5k | ✅ the protocol repo ships an integration for it |
-| [CopilotKit](https://github.com/CopilotKit/CopilotKit) | Drop a copilot into a React, Angular, or mobile app | 39.3k | ✅ package.json declares an AG-UI package |
-| [mastra](https://github.com/mastra-ai/mastra) | Wire a Mastra agent to a chat UI | 30.2k | ✅ the protocol repo ships an integration for it |
-| [ai](https://github.com/vercel/ai) | Bridge the Vercel AI SDK | 28.5k | ✅ the protocol repo ships an integration for it |
-| [ag-ui](https://github.com/ag-ui-protocol/ag-ui) | Read the protocol itself | 22.9k | ✅ spec/package.json declares an AG-UI package |
-| [adk-python](https://github.com/google/adk-python) | Bring a Google ADK agent into a front end | 22.7k | ✅ the protocol repo ships an integration for it |
-| [pydantic-ai](https://github.com/pydantic/pydantic-ai) | Serve a Pydantic AI agent over AG-UI | 21.7k | ✅ the protocol repo ships an integration for it |
-| [OpenBot](https://github.com/CopilotKit/OpenBot) | The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every… | 15.7k | ✅ package.json declares a CopilotKit package |
+| [langgraph](https://github.com/langchain-ai/langgraph) | Stream a LangGraph run into a React app | 46.6k | ✅ the protocol repo ships an integration for it |
+| [agno](https://github.com/agno-agi/agno) | Put an Agno agent behind a copilot | 43.6k | ✅ the protocol repo ships an integration for it |
+| [CopilotKit](https://github.com/CopilotKit/CopilotKit) | Drop a copilot into a React, Angular, or mobile app | 39.4k | ✅ package.json declares an AG-UI package |
+| [mastra](https://github.com/mastra-ai/mastra) | Wire a Mastra agent to a chat UI | 30.3k | ✅ the protocol repo ships an integration for it |
+| [ai](https://github.com/vercel/ai) | Bridge the Vercel AI SDK | 28.7k | ✅ the protocol repo ships an integration for it |
+| [ag-ui](https://github.com/ag-ui-protocol/ag-ui) | Read the protocol itself | 23.6k | ✅ spec/package.json declares an AG-UI package |
+| [adk-python](https://github.com/google/adk-python) | Bring a Google ADK agent into a front end | 22.8k | ✅ the protocol repo ships an integration for it |
+| [pydantic-ai](https://github.com/pydantic/pydantic-ai) | Serve a Pydantic AI agent over AG-UI | 21.8k | ✅ the protocol repo ships an integration for it |
+| [OpenBot](https://github.com/CopilotKit/OpenBot) | The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every… | 16.6k | ✅ package.json declares a CopilotKit package |
 | [tambo](https://github.com/tambo-ai/tambo) | Generative UI SDK for React | 11.2k | ✅ package.json declares a CopilotKit package |
 | [spring-ai](https://github.com/spring-projects/spring-ai) | Put a Spring AI agent behind a copilot | 9.8k | ✅ the protocol repo ships an integration for it |
 | [harness-sdk](https://github.com/strands-agents/harness-sdk) | Run AWS Strands agents with a UI attached | 9.5k | ✅ the protocol repo ships an integration for it |
 | [claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | Front-end the Claude Agent SDK | 8.8k | ✅ the protocol repo ships an integration for it |
-| [OpenDots](https://github.com/CopilotKit/OpenDots) | Your always-on AI coworkers that move between text, calls, and Slack. | 6.9k | ✅ package.json declares an AG-UI package |
+| [OpenDots](https://github.com/CopilotKit/OpenDots) | Your always-on AI coworkers that move between text, calls, and Slack. | 7k | ✅ package.json declares an AG-UI package |
 | [genkit](https://github.com/genkit-ai/genkit) | Connect Firebase Genkit to AG-UI | 6.7k | ✅ the protocol repo ships an integration for it |
 | [openfuse](https://github.com/CopilotKit/openfuse) | A personal agent with a browser, terminal, files, and work that keeps going built with CopilotKit and AG-UI. | 6.7k | ✅ package.json declares an AG-UI package |
 | [agents](https://github.com/cloudflare/agents) | Run an AG-UI agent on Cloudflare | 6.3k | ✅ the protocol repo ships an integration for it |
 | [ag2](https://github.com/ag2ai/ag2) | Connect an AG2 conversation to the browser | 5.1k | ✅ the protocol repo ships an integration for it |
 | [agent-service-toolkit](https://github.com/JoshuaC215/agent-service-toolkit) | Full toolkit for running an AI agent service built with LangGraph, FastAPI and Streamlit | 4.6k | ✅ scripts/agui-client/package.json declares an AG-UI package |
-| [OpenIntelligentUI](https://github.com/CopilotKit/OpenIntelligentUI) | Render generative UI from any agent | 4.4k | ✅ apps/agent/pyproject.toml declares a CopilotKit package |
+| [OpenIntelligentUI](https://github.com/CopilotKit/OpenIntelligentUI) | Render generative UI from any agent | 4.5k | ✅ apps/agent/pyproject.toml declares a CopilotKit package |
 | [langroid](https://github.com/langroid/langroid) | Stream Langroid agents to a UI | 4.2k | ✅ the protocol repo ships an integration for it |
 | [core](https://github.com/cheshire-cat-ai/core) | Run a pluggable agent microservice | 3.1k | ✅ pyproject.toml declares an AG-UI package |
-| [OpenDuet](https://github.com/CopilotKit/OpenDuet) | An Open Source template for a proactive AI agent that gets your work done and keeps you in the loop. | 2.2k | ✅ openbot/package.json declares a CopilotKit package |
-| [trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) | A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation,… | 2k | ✅ test/go.mod declares an AG-UI package |
+| [OpenDuet](https://github.com/CopilotKit/OpenDuet) | An Open Source template for a proactive AI agent that gets your work done and keeps you in the loop. | 2.3k | ✅ openbot/package.json declares a CopilotKit package |
 | [cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator) | Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions | 2k | ✅ pyproject.toml declares an AG-UI package |
+| [trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) | A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation,… | 2k | ✅ test/go.mod declares an AG-UI package |
 | [open-mcp-client](https://github.com/CopilotKit/open-mcp-client) | Talk to any MCP server from an agent chat | 1.7k | ✅ package.json declares a CopilotKit package |
 | [AgenticX](https://github.com/DemonDamon/AgenticX) | Build on a production multi-agent platform | 1.4k | — |
 | [OpenTag](https://github.com/CopilotKit/OpenTag) | Run a self-hosted on-call agent | 1.3k | ✅ package.json declares an AG-UI package |
 | [AGenUI](https://github.com/AGenUI/AGenUI) | Render A2UI natively on iOS, Android, and HarmonyOS | 1.3k | — |
 | [ALwrity](https://github.com/ALwrity/ALwrity) | ALwrity - AI-first Digital Marketing Platform. AI Content Strategy and Planning, Multimodal content generation,… | 1.2k | ✅ frontend/package.json declares a CopilotKit package |
 | [aimock](https://github.com/CopilotKit/aimock) | Mock everything the app talks to | 1.1k | ✅ package.json declares a CopilotKit package |
-| [channels-sdk](https://github.com/CopilotKit/channels-sdk) | Put your agent in Slack, Teams, or Discord | 961 | ✅ examples/mastra-sandbox/package.json declares an AG-UI package |
-| [AgentChat](https://github.com/Shy2593666979/AgentChat) | AgentChat 是一个基于 LLM 的智能体交流平台，内置默认 Agent 并支持用户自定义 Agent。通过多轮对话和任务协作，Agent 可以理解并协助完成复杂任务。项目集成 LangChain、Function… | 948 | ✅ src/backend/pyproject.toml declares an AG-UI package |
-| [Cyrene-Agent](https://github.com/Playa-Cyrene/Cyrene-Agent) | Run an AI desktop companion | 835 | ✅ package.json declares an AG-UI package |
+| [channels-sdk](https://github.com/CopilotKit/channels-sdk) | Put your agent in Slack, Teams, or Discord | 963 | ✅ examples/mastra-sandbox/package.json declares an AG-UI package |
+| [AgentChat](https://github.com/Shy2593666979/AgentChat) | AgentChat 是一个基于 LLM 的智能体交流平台，内置默认 Agent 并支持用户自定义 Agent。通过多轮对话和任务协作，Agent 可以理解并协助完成复杂任务。项目集成 LangChain、Function… | 949 | ✅ src/backend/pyproject.toml declares an AG-UI package |
+| [Cyrene-Agent](https://github.com/Playa-Cyrene/Cyrene-Agent) | Run an AI desktop companion | 841 | ✅ package.json declares an AG-UI package |
 | [financial-agent-ui](https://github.com/virattt/financial-agent-ui) | Study a finished generative-UI front end | 796 | — |
-| [bedrock-agentcore-sdk-python](https://github.com/aws/bedrock-agentcore-sdk-python) | Ship an agent on Bedrock AgentCore | 789 | ✅ pyproject.toml declares an AG-UI package |
-| [dataagent](https://github.com/datagallery-ai/dataagent) | Analyse data in an agent workbench | 701 | ✅ package.json declares an AG-UI package |
-| [haiku.rag](https://github.com/ggozad/haiku.rag) | Agentic RAG for local and self-hosted document search: hybrid retrieval, reranking and multimodal RAG on embedded… | 684 | ✅ app/frontend/package.json declares an AG-UI package |
+| [bedrock-agentcore-sdk-python](https://github.com/aws/bedrock-agentcore-sdk-python) | Ship an agent on Bedrock AgentCore | 790 | ✅ pyproject.toml declares an AG-UI package |
+| [haiku.rag](https://github.com/ggozad/haiku.rag) | Agentic RAG for local and self-hosted document search: hybrid retrieval, reranking and multimodal RAG on embedded… | 686 | ✅ app/frontend/package.json declares an AG-UI package |
+| [dataagent](https://github.com/datagallery-ai/dataagent) | Analyse data in an agent workbench | 666 | ✅ package.json declares an AG-UI package |
 | [open-multi-agent-canvas](https://github.com/CopilotKit/open-multi-agent-canvas) | Manage several agents in one chat | 566 | ✅ agent/pyproject.toml declares a CopilotKit package |
-| [BookWorm](https://github.com/foxminchan/BookWorm) | Reference architecture for building agentic applications with Aspire microservices and micro frontends, integrating… | 508 | ✅ src/Clients/apps/storefront/package.json declares an AG-UI package |
-| [agent-spec](https://github.com/oracle/agent-spec) | Run an Open Agent Spec agent over AG-UI | 458 | ✅ the protocol repo ships an integration for it |
+| [agent-spec](https://github.com/oracle/agent-spec) | Run an Open Agent Spec agent over AG-UI | 463 | ✅ the protocol repo ships an integration for it |
+| [agent-framework](https://github.com/microsoft/agent-framework) | Attach a UI to Microsoft Agent Framework | 444 | ✅ the protocol repo ships an integration for it |
 | [open-research-ANA](https://github.com/CopilotKit/open-research-ANA) | Run a research canvas | 440 | ✅ agent/requirements.txt declares a CopilotKit package |
-| [agent-framework](https://github.com/microsoft/agent-framework) | Attach a UI to Microsoft Agent Framework | 335 | ✅ the protocol repo ships an integration for it |
 | [shadify](https://github.com/CopilotKit/shadify) | Stream shadcn components instead of plain text | 279 | ✅ apps/agent/pyproject.toml declares a CopilotKit package |
-| [b4run](https://github.com/cacheplane/b4run) | Ridiculous speed. Readable code. | 248 | ✅ package.json declares a CopilotKit package |
-| [idun-agent-platform](https://github.com/Idun-Group/idun-agent-platform) | 🟪 Open-source runtime that ships any LangGraph or Google ADK agent as a production-ready FastAPI service. Bundled ,… | 209 | ✅ libs/idun_agent_engine/pyproject.toml declares an AG-UI package |
-| [agentpool](https://github.com/phil65/agentpool) | Orchestrate a pool of configured agents | 206 | ✅ pyproject.toml declares an AG-UI package |
+| [b4run](https://github.com/cacheplane/b4run) | Ridiculous speed. Readable code. | 246 | ✅ package.json declares a CopilotKit package |
+| [idun-agent-platform](https://github.com/Idun-Group/idun-agent-platform) | 🟪 Open-source runtime that ships any LangGraph or Google ADK agent as a production-ready FastAPI service. Bundled ,… | 208 | ✅ libs/idun_agent_engine/pyproject.toml declares an AG-UI package |
+| [agentpool](https://github.com/phil65/agentpool) | Orchestrate a pool of configured agents | 208 | ✅ pyproject.toml declares an AG-UI package |
 | [wayflow](https://github.com/oracle/wayflow) | Serve a Wayflow agent to a front end | 192 | ✅ the protocol repo ships an integration for it |
 | [ui-dojo](https://github.com/mastra-ai/ui-dojo) | Mastra + UI Frameworks | 183 | ✅ package.json declares an AG-UI package |
-| [ibm-watsonx-orchestrate-adk](https://github.com/IBM/ibm-watsonx-orchestrate-adk) | Reach IBM watsonx Orchestrate from a front end | 179 | ✅ the protocol repo ships an integration for it |
+| [ibm-watsonx-orchestrate-adk](https://github.com/IBM/ibm-watsonx-orchestrate-adk) | Reach IBM watsonx Orchestrate from a front end | 180 | ✅ the protocol repo ships an integration for it |
 | [codebase-navigator](https://github.com/starlightknown/codebase-navigator) |  | 178 | ✅ package.json declares a CopilotKit package |
 | [biken](https://github.com/bikenwaldr/biken) |  | 169 | ✅ package.json declares a CopilotKit package |
 | [langrepl](https://github.com/dnntminh/langrepl) | Interactive command-line chat application powered by Langchain, Langgraph, Prompt Toolkit and Rich, AG-UI compatible | 167 | ✅ ui/package.json declares a CopilotKit package |
 | [threadplane](https://github.com/cacheplane/threadplane) | Build agentic Angular apps | 166 | ✅ package.json declares an AG-UI package |
 | [open-gemini-canvas](https://github.com/CopilotKit/open-gemini-canvas) | Build on a Gemini-backed canvas | 155 | ✅ package.json declares a CopilotKit package |
 | [copilotkit-mcp-demo](https://github.com/CopilotKit/copilotkit-mcp-demo) |  | 115 | ✅ package.json declares a CopilotKit package |
+| [pi-kit](https://github.com/Soverius-AI/pi-kit) |  | 112 | ✅ package.json declares an AG-UI package |
 | [coding-agent](https://github.com/AbhinavTheDev/coding-agent) | Your own Coding Agent 🤖 | 110 | ✅ agent/pyproject.toml declares a CopilotKit package |
 | [second-brain-research-dashboard](https://github.com/coleam00/second-brain-research-dashboard) |  | 107 | ✅ agent/pyproject.toml declares an AG-UI package |
 | [ntg-agent](https://github.com/nashtech-garage/ntg-agent) | A sample Chatbot in C# using Microsoft Agent Framework | 106 | ✅ src/Directory.Packages.props declares an AG-UI package |
@@ -72,10 +72,10 @@ is [README.md](README.md).
 | [v0-copilot-next](https://github.com/Tabintel/v0-copilot-next) |  | 100 | ✅ package.json declares a CopilotKit package |
 | [copilotmate](https://github.com/AkashJana18/copilotmate) | Ai assistant made with copilotkit ai | 95 | ✅ package.json declares a CopilotKit package |
 | [layerlens-python](https://github.com/LayerLens/layerlens-python) |  | 95 | ✅ samples/copilotkit/app/backend/requirements.txt declares a CopilotKit package |
+| [agent-adaptor](https://github.com/agent-dance/agent-adaptor) | Go SDK for standardizing local agent execution across `codex`, `claude`, `cursor` and `codebuddy`. | 87 | ✅ go.mod declares an AG-UI package |
 | [vue-copilotkit](https://github.com/fe-51shebao/vue-copilotkit) | Reach for a Vue component library | 86 | ✅ package.json declares a CopilotKit package |
-| [agent-adaptor](https://github.com/agent-dance/agent-adaptor) | Go SDK for standardizing local agent execution across `codex`, `claude`, `cursor` and `codebuddy`. | 83 | ✅ go.mod declares an AG-UI package |
 | [ATHENA](https://github.com/mims-harvard/ATHENA) | Reason over a biomedical knowledge graph | 74 | ✅ pyproject.toml declares an AG-UI package |
-| [agent-sdk-go](https://github.com/agenticenv/agent-sdk-go) | Durable execution framework for AI agents in Go. Keeps agent state, tool calls, and execution loops resilient across… | 71 | ✅ examples/agent_with_agui/ui/package.json declares an AG-UI package |
+| [agent-sdk-go](https://github.com/agenticenv/agent-sdk-go) | Durable execution framework for AI agents in Go. Keeps agent state, tool calls, and execution loops resilient across… | 72 | ✅ examples/agent_with_agui/ui/package.json declares an AG-UI package |
 | [human-in-the-loop-rag-agent](https://github.com/coleam00/human-in-the-loop-rag-agent) | RAG AI Agent with Realtime Source Validation (Human in the Loop) - Built with CopilotKit + Pydantic AI | 68 | ✅ frontend/package.json declares an AG-UI package |
 | [VercelZero](https://github.com/DaveSimoes/VercelZero) | Open-source deployment platform inspired by Vercel, showcasing product-focused frontend architecture, AI-assisted… | 68 | ✅ package.json declares a CopilotKit package |
 | [clawg-ui](https://github.com/contextablemark/clawg-ui) | Put an OpenClaw agent behind a web UI | 64 | ✅ package.json declares an AG-UI package |
@@ -88,22 +88,22 @@ is [README.md](README.md).
 | [asclaw](https://github.com/userlang/asclaw) | 🦀 让每个 AI Agent 都能调用世界的工具 —— MCP 服务器与 AI Skills 的一站式平台： 📥 一键导入 · ⚙️ 自动编译 · 🛫 Serverless 托管 · 💬 AG-UI 实时对话 🧠 技能市场 ·… | 52 | ✅ backend/pyproject.toml declares an AG-UI package |
 | [TitanX](https://github.com/CES-Ltd/TitanX) | Enterprise AI Agent Orchestration Platform — Secure, Observable, Configurable. Multi-agent teams with IAM policies,… | 51 | ✅ package.json declares a CopilotKit package |
 | [crewform](https://github.com/CrewForm/crewform) | Assemble a crew from a form | 50 | — |
+| [Cogitator-AI](https://github.com/cogitator-ai/Cogitator-AI) | AI agents that survive production. Self-hosted TypeScript runtime: multi-provider LLMs, tools with approvals, memory &… | 45 | ✅ examples/package.json declares an AG-UI package |
 | [trunk-transcribe](https://github.com/CrimeIsDown/trunk-transcribe) | Transcription of calls from trunk-recorder using OpenAI Whisper | 45 | ✅ frontend/package.json declares an AG-UI package |
 | [ag-ui-crewai-research](https://github.com/Folken2/ag-ui-crewai-research) | Implement AG-UI with CrewAI | 45 | ✅ package.json declares a CopilotKit package |
-| [Cogitator-AI](https://github.com/cogitator-ai/Cogitator-AI) | AI agents that survive production. Self-hosted TypeScript runtime: multi-provider LLMs, tools with approvals, memory &… | 44 | ✅ examples/package.json declares an AG-UI package |
 | [MindmapCopilot](https://github.com/hoangv97/MindmapCopilot) | Simplifies your mindmap creation. Chat with your copilot to visualize and enrich your map with suggested notes for… | 41 | ✅ package.json declares a CopilotKit package |
 | [Generative-UI-Global-Hackathon-Starter-Kit](https://github.com/jerelvelarde/Generative-UI-Global-Hackathon-Starter-Kit) |  | 40 | ✅ apps/agent/pyproject.toml declares a CopilotKit package |
 | [adk-agui-middleware](https://github.com/trendmicro/adk-agui-middleware) | Put a Google ADK agent behind AG-UI in Python | 40 | ✅ pyproject.toml declares an AG-UI package |
 | [copilot-ai-demo](https://github.com/pingcy/copilot-ai-demo) | CopilotKit AI助手演示应用 - 展示前端UI与后端Agent交互 | 39 | ✅ package.json declares a CopilotKit package |
+| [harness](https://github.com/restatedev/harness) | An adaptable, durable agent harness for reactive agents, built on Restate. | 38 | ✅ packages/examples/package.json declares an AG-UI package |
+| [ai-tutorial](https://github.com/ybak/ai-tutorial) | 中文 AI 应用实战教程（含英文版）：AgentScope Java、MCP、RAGFlow、FastGPT、Langfuse、LiteLLM、CopilotKit，本机实测，在线阅读与源码同仓。Hands-on Chinese AI… | 37 | ✅ books/copilotkit/demo/starfish-console/package.json declares a CopilotKit package |
 | [frontier-agents-workshop](https://github.com/denniszielke/frontier-agents-workshop) | Work through an enterprise workshop | 36 | ✅ requirements.txt declares an AG-UI package |
 | [agentifui](https://github.com/iflabx/agentifui) |  | 36 | ✅ packages/shared/package.json declares an AG-UI package |
 | [tako-copilotkit](https://github.com/TakoData/tako-copilotkit) |  | 36 | ✅ package.json declares a CopilotKit package |
-| [ai-tutorial](https://github.com/ybak/ai-tutorial) | 中文 AI 应用实战教程（含英文版）：AgentScope Java、MCP、RAGFlow、FastGPT、Langfuse、LiteLLM、CopilotKit，本机实测，在线阅读与源码同仓。Hands-on Chinese AI… | 36 | ✅ books/copilotkit/demo/starfish-console/package.json declares a CopilotKit package |
 | [sample-FAST-applications](https://github.com/aws-samples/sample-FAST-applications) | Fullstack AgentCore Solution Template samples repository. See what others have built with FAST! | 35 | ✅ samples/copilotkit-generative-ui/pyproject.toml declares a CopilotKit package |
 | [minimal-copilotkit-langgraph](https://github.com/jrhicks/minimal-copilotkit-langgraph) | Minimal AG-UI Starter Stack w/ LangGraph & 🪁 CopilotKit | 35 | ✅ copilot-runtime-service/package.json declares a CopilotKit package |
 | [open-ag-ui-langgraph](https://github.com/TheGreatBonnie/open-ag-ui-langgraph) |  | 35 | ✅ agent/pyproject.toml declares an AG-UI package |
-| [harness](https://github.com/restatedev/harness) | An adaptable, durable agent harness for reactive agents, built on Restate. | 34 | ✅ packages/examples/package.json declares an AG-UI package |
-| [a2a-demo](https://github.com/ag-ui-protocol/a2a-demo) | See A2A and AG-UI in one app | 32 | ✅ package.json declares an AG-UI package |
+| [a2a-demo](https://github.com/ag-ui-protocol/a2a-demo) | See A2A and AG-UI in one app | 34 | ✅ package.json declares an AG-UI package |
 | [demo-campaign-manager](https://github.com/CopilotKit/demo-campaign-manager) |  | 32 | ✅ package.json declares a CopilotKit package |
 | [langgraph-interrupt-workflow-template](https://github.com/KirtiJha/langgraph-interrupt-workflow-template) | ⚡ Production-ready LangGraph interrupt template with modern web interface \| Human-in-the-loop AI workflows \| FastAPI… | 32 | ✅ examples/copilotkit/package.json declares an AG-UI package |
 | [Socrates](https://github.com/PeterLeeXX/Socrates) |  | 32 | ✅ pyproject.toml declares an AG-UI package |
@@ -111,39 +111,39 @@ is [README.md](README.md).
 | [sample-agentcore-enterprise-platform](https://github.com/aws-samples/sample-agentcore-enterprise-platform) | Amazon Bedrock AgentCore enterprise platform accelerator with AWS CDK, Terraform organization guardrails, MCP/A2A… | 29 | ✅ agent-code/agui-langgraph-agent/requirements.txt declares a CopilotKit package |
 | [isrvd](https://github.com/rehiy/isrvd) | A lightweight operations panel built with Go + Vue 3. It integrates file management, Docker container orchestration,… | 28 | ✅ webview/package.json declares a CopilotKit package |
 | [medplum-ai-concierge](https://github.com/vintasoftware/medplum-ai-concierge) | Healthcare dashboard with AI-powered chart generation | 28 | ✅ apps/agent/package.json declares a CopilotKit package |
+| [kratos-agent](https://github.com/aiappsgbb/kratos-agent) |  | 27 | ✅ src/backend/pyproject.toml declares an AG-UI package |
 | [insight-copilot](https://github.com/al-mz/insight-copilot) | An open-source template that enables natural language querying and real-time data visualization for structured dataset. | 27 | ✅ backend/requirements.txt declares a CopilotKit package |
 | [PawFlow-Agents](https://github.com/allcolor/PawFlow-Agents) | Self-host an agentic workflow platform | 27 | — |
-| [HouseClick](https://github.com/ClickHouse/HouseClick) | House prices app | 27 | ✅ app/package.json declares a CopilotKit package |
-| [kratos-agent](https://github.com/aiappsgbb/kratos-agent) |  | 26 | ✅ src/backend/pyproject.toml declares an AG-UI package |
+| [HouseClick](https://github.com/ClickHouse/HouseClick) | House prices app | 26 | ✅ app/package.json declares a CopilotKit package |
 | [agents-everywhere-starter-kit](https://github.com/CopilotKit/agents-everywhere-starter-kit) |  | 25 | ✅ package.json declares an AG-UI package |
-| [agent-runtimes](https://github.com/datalayer/agent-runtimes) | Run managed agents next to notebooks | 24 | ✅ package.json declares an AG-UI package |
+| [agent-runtimes](https://github.com/datalayer/agent-runtimes) | Run managed agents next to notebooks | 25 | ✅ package.json declares an AG-UI package |
 | [langgraph-whatsapp-bot](https://github.com/GreatHayat/langgraph-whatsapp-bot) | Reach users on WhatsApp | 24 | ✅ pyproject.toml declares a CopilotKit package |
 | [talk-to-page](https://github.com/k0msenapati/talk-to-page) | 🌐 Chat with any URL, anytime! 💬 | 23 | ✅ agent/pyproject.toml declares a CopilotKit package |
 | [acp-to-agui](https://github.com/namanrajpal/acp-to-agui) | Reach a coding agent that speaks ACP | 23 | ✅ example-frontends/copilotkit-demo/package.json declares a CopilotKit package |
 | [mcp-ts](https://github.com/zonlabs/mcp-ts) | An MCP client library for building conversational AI applications with enhanced control and dynamic tool discovery for… | 23 | ✅ examples/agents/package.json declares an AG-UI package |
-| [Perth-Agent-Con-Workshop](https://github.com/0XFF-96/Perth-Agent-Con-Workshop) |  | 22 | ✅ package.json declares a CopilotKit package |
 | [agentfootprint](https://github.com/footprintjs/agentfootprint) | TypeScript AI agent framework with recorded context, tool calls and decisions, plus configurable answer checks. | 22 | ✅ package.json declares an AG-UI package |
 | [open-langgraph-platform](https://github.com/HyunjunJeon/open-langgraph-platform) | Self-host a LangGraph platform | 22 | ✅ install line in its own README |
 | [microsoft-agentic-harness](https://github.com/MCKRUZ/microsoft-agentic-harness) | POC template for Microsoft Agent Framework agentic harness — skills, MCP, tools system modeled after Claude Code… | 22 | ✅ src/Content/Presentation/Presentation.Dashboard/package.json declares an AG-UI package |
+| [opensearch-agent-server](https://github.com/opensearch-project/opensearch-agent-server) | Query OpenSearch through an agent | 22 | ✅ pyproject.toml declares an AG-UI package |
 | [StudyPal](https://github.com/rajesh-adk-137/StudyPal) |  | 22 | ✅ backend/package.json declares a CopilotKit package |
 | [agent](https://github.com/restatedev/agent) | A durable AI agent on Restate: turns survive crashes and new versions, with human approvals, sandboxed code,… | 22 | ✅ packages/apps/web/package.json declares an AG-UI package |
+| [Perth-Agent-Con-Workshop](https://github.com/0XFF-96/Perth-Agent-Con-Workshop) |  | 21 | ✅ package.json declares a CopilotKit package |
 | [ag-ui-4k](https://github.com/Contextable/ag-ui-4k) | Consume AG-UI from Kotlin Multiplatform | 21 | — |
-| [miiflow-agent](https://github.com/MiiFlow/miiflow-agent) | Lightweight Python SDK for LLMs with unified API across 9 providers. Built-in ReAct & Plan-Execute agents, streaming,… | 21 | ✅ pyproject.toml declares an AG-UI package |
-| [opensearch-agent-server](https://github.com/opensearch-project/opensearch-agent-server) | Query OpenSearch through an agent | 21 | ✅ pyproject.toml declares an AG-UI package |
 | [Agent_Studio](https://github.com/Pseudo-Lab/Agent_Studio) | Study a Korean-language agent course | 21 | ✅ web/package.json declares a CopilotKit package |
 | [react-native-ajora](https://github.com/habasefa/react-native-ajora) | The most complete AI agent UI for React Native | 20 | ✅ package.json declares an AG-UI package |
 | [ag-ui-a2a-demo](https://github.com/markmdev/ag-ui-a2a-demo) | Read a compact A2A wiring example | 20 | ✅ package.json declares an AG-UI package |
 | [mastra-agui-dojo](https://github.com/mastra-ai/mastra-agui-dojo) | Mastra + AGUI | 20 | ✅ package.json declares an AG-UI package |
+| [miiflow-agent](https://github.com/MiiFlow/miiflow-agent) | Lightweight Python SDK for LLMs with unified API across 9 providers. Built-in ReAct & Plan-Execute agents, streaming,… | 20 | ✅ pyproject.toml declares an AG-UI package |
 | [agents](https://github.com/nylorun/agents) | The open-source runtime for AI agents. Define agents as files; run them on durable infrastructure you host. | 20 | ✅ package.json declares an AG-UI package |
 | [agui_demo](https://github.com/breeznik/agui_demo) | Compare a React client with a vanilla one | 19 | ✅ frontend-vanilla/package.json declares an AG-UI package |
-| [outpost](https://github.com/CopilotKit/outpost) | AI-powered customer support operations platform | 18 | ✅ package.json declares a CopilotKit package |
+| [outpost](https://github.com/CopilotKit/outpost) | AI-powered customer support operations platform | 19 | ✅ package.json declares a CopilotKit package |
 | [signoff-ui](https://github.com/dgesteves/signoff-ui) | Review what your agent changed and approve what it may do: React components for multi-file diff review and tool… | 18 | ✅ examples/copilotkit/package.json declares an AG-UI package |
 | [Agents.KT](https://github.com/Deep-CodeAI/Agents.KT) | Define agents in a typed Kotlin DSL | 17 | — |
 | [agno-copilotkit-integration](https://github.com/gauravdhiman/agno-copilotkit-integration) | Effort to integrate Copilitkit with Agno framework | 17 | ✅ backend/requirements.txt declares a CopilotKit package |
+| [maelstrom](https://github.com/maelstrom-co/maelstrom) | Maelstrom is a framework for building intent-driven apps. Users say what they want by voice or text, and it… | 17 | ✅ apps/agui-workspace-poc/package.json declares an AG-UI package |
 | [docquery](https://github.com/md-abid-hussain/docquery) | DocQuery: Turn your documentation markdown to knowledgebase | 17 | ✅ docquery-backend/pyproject.toml declares a CopilotKit package |
 | [AG-UI-LangGraph](https://github.com/TheGreatBonnie/AG-UI-LangGraph) |  | 17 | ✅ ag-ui-research-agent/pyproject.toml declares an AG-UI package |
 | [glassbox](https://github.com/jonathanhawkins/glassbox) | Glassbox: a glass cockpit over a self-improving agent swarm that writes real, graded code. WeaveHacks 4. | 16 | ✅ apps/web/package.json declares a CopilotKit package |
-| [maelstrom](https://github.com/maelstrom-co/maelstrom) | Maelstrom is a framework for building intent-driven apps. Users say what they want by voice or text, and it… | 16 | ✅ apps/agui-workspace-poc/package.json declares an AG-UI package |
 | [data-commons-search](https://github.com/EOSC-Data-Commons/data-commons-search) | Search open research data | 15 | ✅ pyproject.toml declares an AG-UI package |
 | [agentic-chat-ui](https://github.com/mallahyari/agentic-chat-ui) |  | 15 | ✅ pyproject.toml declares an AG-UI package |
 | [agentcore-agui-starter](https://github.com/fahmidme/agentcore-agui-starter) | Streaming Strands agents from Amazon Bedrock AgentCore to a Next.js CopilotKit UI over AG-UI. | 14 | ✅ web/package.json declares an AG-UI package |
@@ -151,7 +151,9 @@ is [README.md](README.md).
 | [devfest-medellin-2026-voice-agent-comercial](https://github.com/anuidev8/devfest-medellin-2026-voice-agent-comercial) | devfest-medellin-2026-voice-agent-comercial | 13 | ✅ apps/web/package.json declares an AG-UI package |
 | [Learn-Coding-with-Copilotkit](https://github.com/ARYPROGRAMMER/Learn-Coding-with-Copilotkit) | Not everyone can code, but everyone can learn. This Project is an AI powered DSA/Competitive Programming Helper with… | 13 | ✅ agent/pyproject.toml declares a CopilotKit package |
 | [mcp-client](https://github.com/CopilotKit/mcp-client) | Wire MCP servers into a copilot | 13 | ✅ package.json declares a CopilotKit package |
+| [yai-agent-core](https://github.com/Gi-Tuu/yai-agent-core) | Embeddable, self-adaptive agent kernel for Python hosts: existing functions become tools, tasks auto-route… | 13 | ✅ examples/host_ag_ui_copilotkit/package.json declares an AG-UI package |
 | [DATACLAW-AGENT](https://github.com/gopivikranth28/DATACLAW-AGENT) | A personal data scientist that runs on mac mini built ontop of openclaw; Dataclaw =Openclaw+Gbrain+Custom data-science… | 13 | ✅ pyproject.toml declares an AG-UI package |
+| [material3-expressive](https://github.com/Language-Lit/material3-expressive) | Material 3 Expressive components for React 18 and 19 — 41 conformant components, precompiled CSS, typed theme and… | 13 | ✅ package.json declares a CopilotKit package |
 | [football-agent-adk-copilotkit](https://github.com/tosun-si/football-agent-adk-copilotkit) | This repository is a fork of football-agent-adk that pairs the same ADK + BigQuery MCP agent with a Copilot Kit… | 13 | ✅ webapp/package.json declares a CopilotKit package |
 | [GenUI_MCP](https://github.com/adner/GenUI_MCP) | Turn a sentence into a rendered UI over MCP | 12 | ✅ package.json declares an AG-UI package |
 | [agui-chain](https://github.com/alibaba/agui-chain) | Chain AG-UI runs together | 12 | ✅ package.json declares an AG-UI package |
@@ -163,7 +165,6 @@ is [README.md](README.md).
 | [agent-craft-lab](https://github.com/TimothySu2015/agent-craft-lab) | Open-source AI Agent platform built on .NET — design, test, and deploy agent workflows | 12 | ✅ AgentCraftLab.Web/package.json declares an AG-UI package |
 | [hndigest](https://github.com/Anmol-Baranwal/hndigest) | Chat to build your own personalized Hacker News email digest and schedule it. | 11 | ✅ package.json declares a CopilotKit package |
 | [dsh-ag-ui](https://github.com/CaiZongyuan/dsh-ag-ui) | AG-UI protocol gateway plugin for DeepSeek Harness | 11 | ✅ package.json declares an AG-UI package |
-| [yai-agent-core](https://github.com/Gi-Tuu/yai-agent-core) | Embeddable, self-adaptive agent kernel for Python hosts: existing functions become tools, tasks auto-route… | 11 | ✅ examples/host_ag_ui_copilotkit/package.json declares an AG-UI package |
 | [si-mapper](https://github.com/hq-opensource/si-mapper) | Transform static HVAC multi-modal data into an engineering-equivalent digital twin. The agent will autonomously… | 11 | ✅ mapper/package.json declares an AG-UI package |
 | [use-ai](https://github.com/meetsmore/use-ai) | A React client/framework for easily enabling AI to control your users frontend. | 11 | ✅ packages/core/package.json declares an AG-UI package |
 | [negentropy](https://github.com/ThreeFish-AI/negentropy) | An agentic system built on a "One Root, Five Wings" architecture, dedicated to combating the entropy production of… | 11 | ✅ apps/negentropy-ui/package.json declares an AG-UI package |
@@ -178,9 +179,7 @@ is [README.md](README.md).
 | [Legal-Document-Reviewer](https://github.com/ARYPROGRAMMER/Legal-Document-Reviewer) | Review a contract in the browser | 8 | ✅ package.json declares a CopilotKit package |
 | [generative-ui-london-hackathon-starter](https://github.com/jerelvelarde/generative-ui-london-hackathon-starter) | Start a generative-UI project in an afternoon | 8 | ✅ package.json declares an AG-UI package |
 | [jb-ai-orchestrator](https://github.com/Joseph1977/jb-ai-orchestrator) | Deployable agent harness for Cursor, Claude, and AGENTS.md playbooks—with MCP tools, AG-UI, durable pause/resume, and… | 8 | ✅ src/requirements.txt declares an AG-UI package |
-| [fastapi_langgraph_template](https://github.com/TekkenSteve/fastapi_langgraph_template) | Production-ready template for a self-hosted Agent Protocol server: FastAPI + LangGraph + PostgreSQL (+ optional… | 8 | ✅ apps/web/package.json declares an AG-UI package |
 | [podcast_agent](https://github.com/XingtongCai/podcast_agent) | AI 驱动的播客创作助手，专注于从文字/视频/音频内容识别到播客制作的全流程 | 8 | ✅ backend/requirements.txt declares an AG-UI package |
-| [omxcode](https://github.com/abhisheksreesaila/omxcode) | Write an app once in Mojo; get native Linux, web, Mac and iPhone apps, with the GPU in the same language | 7 | ✅ bench/copilotkit/package.json declares an AG-UI package |
 | [ag-ui-vue](https://github.com/and-effect/ag-ui-vue) | ag-ui-vue is a Vue toolkit for building AI-powered User Interfaces. Building on the ag-ui protocol, it gives you… | 7 | ✅ package.json declares an AG-UI package |
 | [generative-a11y](https://github.com/bhaveshchow20/generative-a11y) | Keep a streaming agent interface accessible | 7 | ✅ package.json declares an AG-UI package |
 | [openmuse-standalone](https://github.com/caspianchan31/openmuse-standalone) | Self-hosted OpenMuse: a personal AI agent whose conversations live in your own Postgres (or embedded PGlite), not a… | 7 | ✅ package.json declares an AG-UI package |
@@ -192,20 +191,21 @@ is [README.md](README.md).
 | [aparte](https://github.com/apartejs/aparte) | Framework-agnostic AI chat built with Web Components. Streaming, tools, attachments, branching and… | 6 | ✅ apps/examples/_shared/package.json declares an AG-UI package |
 | [django-admin-agent](https://github.com/Artui/django-admin-agent) | A chat agent in the Django admin: it reads your data, fills forms and filters on the live page, and asks before… | 6 | ✅ pyproject.toml declares an AG-UI package |
 | [sample-multimodal-training-assistant](https://github.com/aws-samples/sample-multimodal-training-assistant) |  | 6 | ✅ agent/pyproject.toml declares an AG-UI package |
+| [based](https://github.com/Cyronius/based) | A native database workbench for SQL Server, Snowflake, and LanceDB, built around AI that can actually see and work… | 6 | ✅ core/package.json declares an AG-UI package |
 | [agui-inspector](https://github.com/dogganidhal/agui-inspector) | See the wire of any AG-UI server. Records every request and SSE frame, validates them against the protocol, and drives… | 6 | ✅ packages/inspector/package.json declares an AG-UI package |
 | [copilotkit-debugger](https://github.com/mnutt/copilotkit-debugger) | Watch the event stream go by | 6 | ✅ package.json declares a CopilotKit package |
 | [Bifrost-AI](https://github.com/RobbieXie/Bifrost-AI) | A hybrid AI assistant framework linking structural workflow engines and reasoning LLM agents through LangGraph-powered… | 6 | ✅ pyproject.toml declares an AG-UI package |
+| [fastapi_langgraph_template](https://github.com/TekkenSteve/fastapi_langgraph_template) | Production-ready template for a self-hosted Agent Protocol server: FastAPI + LangGraph + PostgreSQL (+ optional… | 6 | ✅ apps/web/package.json declares an AG-UI package |
 | [10xgraph-api](https://github.com/10xGraph/10xgraph-api) | API server and CLI for 10xGraph, self-hosted infrastructure for AI applications. Serves your agents and tasks with JWT… | 5 | ✅ pyproject.toml declares an AG-UI package |
 | [AgUI_MicrosoftAgentFramework_Sample](https://github.com/adner/AgUI_MicrosoftAgentFramework_Sample) | Try the Microsoft Agent Framework path | 5 | ✅ package.json declares an AG-UI package |
 | [django-ag-ui](https://github.com/Artui/django-ag-ui) | Serve an AG-UI agent from Django | 5 | ✅ pyproject.toml declares an AG-UI package |
 | [fullstack-agents-generative-ui-talk](https://github.com/CopilotKit/fullstack-agents-generative-ui-talk) |  | 5 | ✅ apps/agent/pyproject.toml declares a CopilotKit package |
-| [based](https://github.com/Cyronius/based) | A native database workbench for SQL Server, Snowflake, and LanceDB, built around AI that can actually see and work… | 5 | ✅ core/package.json declares an AG-UI package |
 | [agui](https://github.com/gbaeke/agui) | Demo AG-UI with Microsoft Agent Framework | 5 | ✅ src/frontend/package.json declares a CopilotKit package |
 | [comonadic-harness](https://github.com/getmissionctrl/comonadic-harness) | A comonadic agent harness: Free/Cofree recipe-oracle pairing with a closed alphabet, affordance/admit repair, and… | 5 | ✅ web/package.json declares an AG-UI package |
 | [ag-ui-adk-grounding-app](https://github.com/Greyisheep/ag-ui-adk-grounding-app) | See grounding wired into an agent | 5 | ✅ package.json declares an AG-UI package |
 | [tackui](https://github.com/Hady-Ahmed/tackui) | A unified frontend for custom agents speaking the AG-UI protocol. Built on CopilotKit with a pluggable agent registry… | 5 | ✅ package.json declares a CopilotKit package |
+| [ice-agent-console](https://github.com/ice-render/ice-agent-console) | AG-UI | 5 | ✅ package.json declares an AG-UI package |
 | [openmuse](https://github.com/jerelvelarde/openmuse) | An open-source personal agent with a persistent browser computer, CopilotKit rich chat, and a React Native app. | 5 | ✅ package.json declares an AG-UI package |
-| [generative-ui-foundry-hosted-agents](https://github.com/leestott/generative-ui-foundry-hosted-agents) | Generative UI for AI agents on Microsoft Foundry: a .NET 10 Agent Framework agent over AG-UI, a CopilotKit runtime,… | 5 | ✅ frontend/package.json declares a CopilotKit package |
 | [agent-composer](https://github.com/mhattingpete/agent-composer) | A repo for general multi-agent interaction; design your own agents or combine the built in agents, add your own tools… | 5 | ✅ backend/pyproject.toml declares an AG-UI package |
 | [company-intel-dotnet](https://github.com/NikiforovAll/company-intel-dotnet) | RAG document intelligence with .NET AI building blocks (Microsoft.Extensions.AI, VectorData, Agents) and Aspire | 5 | ✅ src/CompanyIntel.UI/package.json declares an AG-UI package |
 | [uncensored.ai](https://github.com/pramodthe/uncensored.ai) | decentralized web search | 5 | ✅ deep-agent/agent/pyproject.toml declares a CopilotKit package |
@@ -221,9 +221,10 @@ is [README.md](README.md).
 | [agentdeck](https://github.com/agentdecksdk/agentdeck) | AgentDeck SDK: the execution layer for agentic software. Agents, tools and workflows as plain Python, with sessions,… | 4 | ✅ pyproject.toml declares an AG-UI package |
 | [2026-AI-Stack](https://github.com/Coding-Crashkurse/2026-AI-Stack) |  | 4 | ✅ agents/orchestrator/pyproject.toml declares an AG-UI package |
 | [laravelday-2026](https://github.com/datomatic/laravelday-2026) | Demo del talk LaravelDay 2026 "Apri la tua app agli agenti: MCP, AG-UI e A2UI" | 4 | ✅ package.json declares an AG-UI package |
-| [axiom-masterclass-gotech-world-2026](https://github.com/gsans/axiom-masterclass-gotech-world-2026) | Lab materials for the Axiom Masterclass at GoTech World 2026 (Bucharest): hands-on agentic engineering with ADK and… | 4 | ✅ mission-control/backend/pyproject.toml declares an AG-UI package |
-| [ice-agent-console](https://github.com/ice-render/ice-agent-console) | AG-UI | 4 | ✅ package.json declares an AG-UI package |
+| [axiom-masterclass-gotech-world-2026](https://github.com/gsans/axiom-masterclass-gotech-world-2026) | Lab materials for the Axiom Masterclass at GoTech World 2026 (Bucharest): hands-on agentic engineering with ADK, MCP,… | 4 | ✅ mission-control/backend/pyproject.toml declares an AG-UI package |
 | [llmux](https://github.com/kelindar/llmux) | Expose Go agents via OpenAI, Anthropic, and Responses protocols. | 4 | ✅ examples/agui/package.json declares an AG-UI package |
+| [ag-ui-rust](https://github.com/KimSoungRyoul/ag-ui-rust) | Rust SDK for the AG-UI and A2UI protocols: typed events, typestate server emitters, executor-agnostic client, axum… | 4 | ✅ crates/ag-ui/Cargo.toml declares an AG-UI package |
+| [generative-ui-foundry-hosted-agents](https://github.com/leestott/generative-ui-foundry-hosted-agents) | Generative UI for AI agents on Microsoft Foundry: a .NET 10 Agent Framework agent over AG-UI, a CopilotKit runtime,… | 4 | ✅ frontend/package.json declares a CopilotKit package |
 | [2026-claude-classroom](https://github.com/rstropek/2026-claude-classroom) |  | 4 | ✅ session-1-result/package.json declares an AG-UI package |
 | [AG-UI-AG2](https://github.com/TheGreatBonnie/AG-UI-AG2) |  | 4 | ✅ ag-ui-travel-agent/pyproject.toml declares an AG-UI package |
 | [AG-UI-CrewAI](https://github.com/TheGreatBonnie/AG-UI-CrewAI) |  | 4 | ✅ ag-ui-restaurant-agent/pyproject.toml declares an AG-UI package |
@@ -235,17 +236,19 @@ is [README.md](README.md).
 | [boilerworks-django-nextjs-copilotkit](https://github.com/ConflictHQ/boilerworks-django-nextjs-copilotkit) | Django 6 + Next.js 16 + CopilotKit — django-nextjs template with an agentic copilot layer pre-wired (AG-UI, Pydantic AI) | 3 | ✅ frontend/package.json declares an AG-UI package |
 | [find-the-bug](https://github.com/CopilotKit/find-the-bug) | Practise on a broken app on purpose | 3 | ✅ my-app/package.json declares a CopilotKit package |
 | [rag](https://github.com/DimaOshchepkov/rag) | RAG with hybrid search (BGE-M3 + Qdrant RRF), LangGraph agent via AG-UI protocol, CopilotKit chat frontend. 7… | 3 | ✅ services/agent/pyproject.toml declares a CopilotKit package |
+| [Tracon](https://github.com/farukatasoy/Tracon) | Production control plane for Microsoft Agent Framework: recorded runs, tenant isolation, governance, and an embedded… | 3 | ✅ Directory.Packages.props declares an AG-UI package |
 | [agentic-fullstack-template](https://github.com/fulltechfactory/agentic-fullstack-template) | A fullstack template for building AI agentic applications with CopilotKit and Agno | 3 | ✅ backend/requirements.txt declares an AG-UI package |
 | [compliance-servers](https://github.com/Geeksfino/compliance-servers) |  | 3 | ✅ agui-test-server/package.json declares an AG-UI package |
+| [open-receipt](https://github.com/happydeveloper/open-receipt) | 열린영수증: 영수증을 올리면 AI 에이전트가 증빙 묶음을 완성하는, 작은 단체를 위한 지출 기록·결산 도구 (GPL-3.0-or-later) | 3 | ✅ package.json declares an AG-UI package |
 | [agentickit](https://github.com/hec-ovi/agentickit) | AI copilot for React apps. Reads your state, fills forms, confirms actions, calls your tools. Multi-agent, AI SDK 6 +… | 3 | ✅ examples/travel/package.json declares an AG-UI package |
 | [pydantic-ai-ws-agent](https://github.com/huynguyengl99/pydantic-ai-ws-agent) | Pydantic AI agent served over the AG-UI protocol on a WebSocket: streaming, human-in-the-loop approvals, and multi-tab… | 3 | ✅ server/pyproject.toml declares an AG-UI package |
 | [foundry-voice-live](https://github.com/iLoveAgents/foundry-voice-live) | SDK and tools for Microsoft Foundry Voice Live API - real-time voice interactions with AI agents | 3 | ✅ examples/package.json declares an AG-UI package |
 | [virtual-panel-action-plan-scoring](https://github.com/JamiesonLabUTSW/virtual-panel-action-plan-scoring) | Demonstrates how example-conditioned LLM personas can simulate expert rater panels and generate consensus evaluations,… | 3 | ✅ client/package.json declares a CopilotKit package |
 | [chiefclaw](https://github.com/jerelvelarde/chiefclaw) |  | 3 | ✅ package.json declares a CopilotKit package |
 | [hybrid-multi-agents](https://github.com/jetzlstorfer/hybrid-multi-agents) |  | 3 | ✅ web/package.json declares an AG-UI package |
+| [ag-ui-rust](https://github.com/kaija/ag-ui-rust) | AG UI agent client protocol Rust library | 3 | ✅ crates/ag-ui-protocol/Cargo.toml declares an AG-UI package |
 | [agentscope-agui-scaffold](https://github.com/Ken-LK/agentscope-agui-scaffold) | Run an AgentScope 2.0 agent workbench in minutes — no model key required. Native AG-UI + assistant-ui scaffold with… | 3 | ✅ frontend/package.json declares an AG-UI package |
 | [PAI-DeepSearch](https://github.com/KilluaYZ/PAI-DeepSearch) | 用PAI-Langstudio实现Research Agent | 3 | ✅ pyproject.toml declares an AG-UI package |
-| [ag-ui-rust](https://github.com/KimSoungRyoul/ag-ui-rust) | Rust SDK for the AG-UI and A2UI protocols: typed events, typestate server emitters, executor-agnostic client, axum… | 3 | ✅ crates/ag-ui/Cargo.toml declares an AG-UI package |
 | [langchain-copilotkit](https://github.com/mahm/langchain-copilotkit) | CopilotKit Integration for LangChain Agent (deepagentsjs) | 3 | ✅ sample/package.json declares a CopilotKit package |
 | [mastra-starter](https://github.com/novostudiotech/mastra-starter) | Modern AI agent starter — Mastra + NestJS 11 + CopilotKit + Better Auth. Delegated tools pattern, multi-agent… | 3 | ✅ apps/api/package.json declares an AG-UI package |
 | [grad-paddy](https://github.com/olamideba/grad-paddy) | Grad Paddy is a multi-step AI agent built for the Google Cloud Rapid Agent Hackathon. It targets the graduate school… | 3 | ✅ frontend/package.json declares an AG-UI package |
@@ -274,35 +277,32 @@ is [README.md](README.md).
 | [GoAI](https://github.com/Cai-Tang-www/GoAI) | 一个多agent平台，后期会用到字节中间件，其他都是我练手加进去的feat，想手搓一个agent管理平台 | 2 | ✅ go.mod declares an AG-UI package |
 | [dash-copilotkit](https://github.com/dash-copilotkit/dash-copilotkit) | Add a copilot to a Plotly Dash app | 2 | ✅ package.json declares a CopilotKit package |
 | [copilotkit](https://github.com/dataanalystram/copilotkit) |  | 2 | ✅ package.json declares a CopilotKit package |
-| [career-agent-site](https://github.com/davinwang/career-agent-site) | The candidate-side AI career platform: a mentor agent that coaches you to a great résumé, and a recruiter-facing agent… | 2 | ✅ backend/package.json declares an AG-UI package |
 | [assistant-runtime](https://github.com/eandualem/assistant-runtime) | Put an assistant inside your own application: streamed turns over Socket.IO or AG-UI, sessions as message trees, tools… | 2 | ✅ pyproject.toml declares an AG-UI package |
-| [y-point](https://github.com/ExileLine/y-point) | Lightweight, self-hosted multi-agent collaborative runtime platform — PydanticAI, AG-UI SSE, OpenSandbox, pgvector,… | 2 | ✅ pyproject.toml declares an AG-UI package |
+| [y-point](https://github.com/ExileLine/y-point) | Lightweight, self-hosted multi-agent team platform — recruit specialized AI teams in one chat turn with built-in SOPs,… | 2 | ✅ pyproject.toml declares an AG-UI package |
 | [ag-ui](https://github.com/general-intelligence-systems/ag-ui) | Ruby server implementation of the AG-UI protocol (SSE streaming, run loop, client tools, A2UI) for driving CopilotKit… | 2 | ✅ verification/a2ui-pdf-analyst/package.json declares an AG-UI package |
 | [agno-agui-test](https://github.com/georgeneokq/agno-agui-test) | For testing and fixing bugs with Agno's AGUIApp using CopilotKit as the frontend | 2 | ✅ agents/pyproject.toml declares an AG-UI package |
 | [chat-charge-trace](https://github.com/Greyisheep/chat-charge-trace) | Chat, Charge, Trace: an agentic shop with AG-UI chat and Monnify checkout, live-instrumented at API Conf Lagos 2026 | 2 | ✅ backend/requirements.txt declares an AG-UI package |
 | [gugu-agent](https://github.com/gugu-bigking/gugu-agent) | gugu-agent，基于agent-service-toolkit框架的多模态agent系统 | 2 | ✅ scripts/agui-client/package.json declares an AG-UI package |
-| [open-receipt](https://github.com/happydeveloper/open-receipt) | 열린영수증: 영수증을 올리면 AI 에이전트가 증빙 묶음을 완성하는, 작은 단체를 위한 지출 기록·결산 도구 (GPL-3.0-or-later) | 2 | ✅ package.json declares an AG-UI package |
 | [ai-weather-assistant](https://github.com/hello-jun/ai-weather-assistant) | 一个 Next.js技术栈构建的有前后端的 AI 天气查询助手。接入了AGUI+A2UI 协议，有 HITL 人机协作流程。采用 DeepSeek 作为思考模型。仅供学习使用 | 2 | ✅ package.json declares an AG-UI package |
+| [ecommerce-backend](https://github.com/Hieuej147/ecommerce-backend) | Event-driven microservices e-commerce backend: NestJS 11, gRPC, Prisma, PostgreSQL, Stripe, Clerk, Inngest, AI… | 2 | ✅ package.json declares an AG-UI package |
 | [streamblocks](https://github.com/hotherio/streamblocks) | Extract structured blocks out of a token stream | 2 | ✅ pyproject.toml declares an AG-UI package |
 | [dairy-360](https://github.com/i-adnanali/dairy-360) | Dairy farm management with animal records, veterinary care, vaccination tracking, lifetime reports, milk production… | 2 | ✅ server/package.json declares an AG-UI package |
 | [bedrock-agentcore-sdk-python](https://github.com/isaccanedo/bedrock-agentcore-sdk-python) | Python SDK for transforming any AI agent into a production-ready application. Framework-agnostic primitives for… | 2 | ✅ pyproject.toml declares an AG-UI package |
 | [ag-ui-dify-adapter](https://github.com/JasonYoo2020/ag-ui-dify-adapter) | Front-end a Dify app | 2 | ✅ pyproject.toml declares an AG-UI package |
 | [langchain-ag-ui-angular](https://github.com/JayChase/langchain-ag-ui-angular) | A full-stack LangGraph agent sample with an Angular chat UI, AG-UI streaming, and frontend tool rendering. Built with… | 2 | ✅ package.json declares an AG-UI package |
 | [agents-everywhere-starter-kit](https://github.com/jerelvelarde/agents-everywhere-starter-kit) | Starter kit for the Agents, Everywhere: Bots, Channels & More global hackathon (AI Tinkerers x OpenAI, 12 Sep 2026).… | 2 | ✅ package.json declares an AG-UI package |
-| [ag-ui-rust](https://github.com/kaija/ag-ui-rust) | AG UI agent client protocol Rust library | 2 | ✅ crates/ag-ui-protocol/Cargo.toml declares an AG-UI package |
 | [agent-chat](https://github.com/la-fabrique/agent-chat) | One chat for every AI agent in your company: open source, self-hosted, built on AG-UI. | 2 | ✅ packages/chat-api/package.json declares an AG-UI package |
-| [ag-ui-validate](https://github.com/langport-dev/ag-ui-validate) | Conformance validator for the AG-UI (Agent–User Interaction Protocol). Point it at an AG-UI endpoint — or feed it a… | 2 | ✅ package.json declares an AG-UI package |
 | [AegisOps](https://github.com/Liny777/AegisOps) | Enterprise-level Sre Agent | 2 | ✅ frontend/package.json declares an AG-UI package |
 | [a2a-demo-rebuilt](https://github.com/markmdev/a2a-demo-rebuilt) |  | 2 | ✅ package.json declares an AG-UI package |
 | [ai_home_designer](https://github.com/mezberg/ai_home_designer) |  | 2 | ✅ package.json declares an AG-UI package |
 | [ts-elise-oss](https://github.com/mrpotatodip/ts-elise-oss) | Composable UI for AI agents, driven by AG-UI protocol events | 2 | ✅ package.json declares an AG-UI package |
 | [research-agent](https://github.com/pbroz35/research-agent) | Research agent: LangChain deep agent reaching its tools over MCP, with a live tool-call UI. Cloud Run + Neon pgvector… | 2 | ✅ services/backend/pyproject.toml declares an AG-UI package |
 | [MicrosoftAgentFrameworkAgentWithVueAG-UIClient](https://github.com/pjrusso/MicrosoftAgentFrameworkAgentWithVueAG-UIClient) |  | 2 | ✅ VueAG-UIClient/package.json declares an AG-UI package |
-| [XDuet](https://github.com/rajwardhanspimple/XDuet) |  | 2 | ✅ openbot/package.json declares a CopilotKit package |
 | [Ledgerglass](https://github.com/rbaran17/Ledgerglass) | An open source spreadsheet alternative that is interoperable with the LLM and embeddable within applications | 2 | ✅ tests/agent-ui-host/package.json declares an AG-UI package |
 | [cyrene-agent-PLUS](https://github.com/rossiiloveyou-crypto/cyrene-agent-PLUS) | 基于cyrene-agent的增强版分支，对QQ聊天及其管理做出重大优化 | 2 | ✅ package.json declares an AG-UI package |
 | [strands-agents-ui](https://github.com/ryancormack/strands-agents-ui) |  | 2 | ✅ packages/ag-ui-strands-adapter/package.json declares an AG-UI package |
 | [adk-copilotkit-template](https://github.com/sainteclaired/adk-copilotkit-template) | Scaffolding for agent-based application using Google ADK, Copilotkit, and AG-UI | 2 | ✅ app/pyproject.toml declares an AG-UI package |
+| [drawingbook](https://github.com/sarvika/drawingbook) | React component library and design system for work apps: app shell, data tables, controls, status and agent chat, with… | 2 | ✅ package.json declares an AG-UI package |
 | [ngx-json-render](https://github.com/shteynu/ngx-json-render) | Generative UI for Angular: a json-render renderer that streams AI-generated JSON specs into real Angular components… | 2 | ✅ package.json declares an AG-UI package |
 | [adk-agui-converter](https://github.com/sicko7947/adk-agui-converter) | A Go package for implementing the AG-UI (Agent-User Interaction) protocol for Google ADK-go, enabling seamless… | 2 | ✅ go.mod declares an AG-UI package |
 | [ag-ui-packt-intro](https://github.com/Soverius-AI/ag-ui-packt-intro) |  | 2 | ✅ package.json declares an AG-UI package |
@@ -317,15 +317,11 @@ is [README.md](README.md).
 | [life-book-by-jack-and-lok](https://github.com/wonglok/life-book-by-jack-and-lok) |  | 2 | ✅ package.json declares an AG-UI package |
 | [microsoft-agent](https://github.com/yukaimingming/microsoft-agent) | 基于 Microsoft Agent Framework (MAF) 1.22 与 .NET 10 WebAPI 的智能体全功能工作台，全栈对接 React 19 + AI SDK Elements 前端 UI | 2 | ✅ frontend/apps/web/package.json declares an AG-UI package |
 | [ag-ui-demo](https://github.com/zdsbs/ag-ui-demo) |  | 2 | ✅ requirements.txt declares an AG-UI package |
-| [Cross-Bay](https://github.com/zzys-cmd/Cross-Bay) | 跨境电商选购 Agent：AgentScope 2.x + FastAPI + AG-UI | 2 | ✅ pyproject.toml declares an AG-UI package |
-| [Anime-Agent](https://github.com/0xSelenicDove/Anime-Agent) | Live2D desktop AI agent powered by CyreneHarness — a real tool-use agent loop with permission-gated execution and… | 1 | ✅ package.json declares an AG-UI package |
-| [showcase-ai-agents-pdf-analyst](https://github.com/adelamare-dev/showcase-ai-agents-pdf-analyst) | Agentic document intelligence: PDF extraction → structured data → generative UI (A2UI), fixed-vs-dynamic schema… | 1 | ✅ package.json declares an AG-UI package |
-| [showcase-deep-agents-finance-erp](https://github.com/adelamare-dev/showcase-deep-agents-finance-erp) | A finance ERP whose AI assistant orchestrates sub-agents you can watch, asks approval before paying or restocking, and… | 1 | ✅ package.json declares an AG-UI package |
 | [ravnar](https://github.com/nebari-dev/ravnar) | Start from a pluggable AG-UI server | 1 | ✅ pyproject.toml declares an AG-UI package |
 | [registry](https://github.com/zonlabs/registry) | Register and discover agents | 1 | — |
 | [copilot-agent-network](https://github.com/iknowcodesoup/copilot-agent-network) | Study a reference multi-agent architecture | 0 | ✅ package.json declares a CopilotKit package |
 
-<sub>319 AG-UI projects · same rows as data in [catalog.csv](catalog.csv) · rebuilt by
+<sub>315 AG-UI projects · same rows as data in [catalog.csv](catalog.csv) · rebuilt by
 [`build-catalog.mjs`](.github/scripts/build-catalog.mjs) on every
 [refresh-catalog](.github/workflows/refresh-catalog.yml) run · edits here are overwritten, send them
 to [README.md](README.md).</sub>
