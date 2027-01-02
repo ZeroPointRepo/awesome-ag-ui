@@ -376,7 +376,7 @@ The plugins those sessions run are catalogued in
 
 ### Render the agent in your front end
 
-- **Add a chat element with one tag** with [ag-ui-web-component](https://github.com/Artui/ag-ui-web-component) by [Artui](https://github.com/Artui). Framework-free <ag-ui-chat> custom element speaking the protocol directly. 2★, MIT.
+- **Add a chat element with one tag** with [agents-web-components](https://github.com/Artui/agents-web-components) by [Artui](https://github.com/Artui). Framework-free <ag-ui-chat> custom element speaking the protocol directly. 2★, MIT.
 - **Render A2UI natively on iOS, Android, and HarmonyOS** with [AGenUI](https://github.com/AGenUI/AGenUI) by [AGenUI](https://github.com/AGenUI). High-performance streaming renderer for the structured-UI payload AG-UI carries. 1,120★, Apache-2.0.
 - **Build agentic Angular apps** with [threadplane](https://github.com/cacheplane/threadplane) by [cacheplane](https://github.com/cacheplane). Angular SDK over @ag-ui/client with generative UI support. 70★, MIT.
 - **Drop a copilot into a React, Angular, or mobile app** with [CopilotKit](https://github.com/CopilotKit/CopilotKit) by [CopilotKit](https://github.com/CopilotKit). The reference front-end stack for AG-UI, from the team that wrote the protocol. Chat, generative UI, shared state, and human in the loop out of the box. 37,068★, MIT.
